@@ -2,10 +2,10 @@
   "version": "PREMIUM-HEAD",
   "verdict": "PREMIUM_HEAD_BUILT",
   "scope": "PREMIUM_ONLY",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "PREMIUM_STATE": "SHORT_PREMIUM_STRONG",
-  "basis_z": 1.921,
-  "basis_eur_t": 107.82,
+  "basis_z": 1.636,
+  "basis_eur_t": 104.96,
   "official_proxy_status": "official_rolling",
   "PRIME_NATURE": "PRIME_PHYSICALLY_JUSTIFIED",
   "LIFECYCLE_STATE": "COMPRESSION_DELAYED",
@@ -26,7 +26,7 @@
       "fresh": true
     },
     "CBOT_SUPPORT": {
-      "value": "LOW",
+      "value": "MEDIUM",
       "fresh": true
     },
     "PHYSICAL_TENSION": {
@@ -42,8 +42,8 @@
       "fresh": true
     },
     "WEATHER_WARNING_EU": {
-      "value": "UNKNOWN",
-      "fresh": false
+      "value": "MEDIUM",
+      "fresh": true
     },
     "ACTIVE_SIGNAL_HEALTH": {
       "value": "SLOW",
@@ -55,32 +55,34 @@
     }
   },
   "warnings": [
-    "prime adoss\u00e9e \u00e0 une tension physique (backwardation) -> compression plus lente"
+    "prime adoss\u00e9e \u00e0 une tension physique (backwardation) -> compression plus lente",
+    "diagnostics p\u00e9rim\u00e9s (non frais) : ['cot']"
   ],
   "consistency": {
     "verdict": "LIVE_SIGNAL_CONSISTENT",
-    "reference_date": "2026-11-27",
+    "reference_date": "2026-11-30",
     "stale_authoritative_layers": [],
     "stale_reporting_only_layers": [
       "v101",
-      "v99",
-      "daily_latest"
+      "v99"
     ]
   },
   "freshness": {
-    "verdict": "CONTEXT_COHERENT",
-    "context_lag_days": 10,
-    "disabled": []
+    "verdict": "CONTEXT_DEGRADED",
+    "context_lag_days": 13,
+    "disabled": [
+      "cot"
+    ]
   },
   "session_truth": {
-    "n_days": 131,
+    "n_days": 132,
     "n_final_days": 88,
-    "last_date": "2026-11-27",
+    "last_date": "2026-11-30",
     "last_final_date": "2026-10-30",
     "last_record_status": "PROVISIONAL",
     "last_day_provisional": true,
     "session_status_counts": {
-      "PROVISIONAL": 128,
+      "PROVISIONAL": 129,
       "REVISED": 85,
       "FINAL": 3
     }
@@ -99,8 +101,8 @@
     "farmer_backtest.py",
     "asymmetric_module.py"
   ],
-  "explanation": "Prime SHORT_PREMIUM_STRONG (basis 107.82 \u20ac/t, z 1.921, official_rolling). Contexte : ADVERSE LOW, CBOT_SUPPORT LOW, PHYSICAL_TENSION HIGH (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU UNKNOWN. Sant\u00e9 signal SLOW. Objectif recommand\u00e9 **z->0.5** (r\u00e8gle fig\u00e9e V56). Horizon ~51 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
-  "generated_at": "2026-11-27 15:27:52 UTC",
+  "explanation": "Prime SHORT_PREMIUM_STRONG (basis 104.96 \u20ac/t, z 1.636, official_rolling). Contexte : ADVERSE LOW, CBOT_SUPPORT MEDIUM, PHYSICAL_TENSION HIGH (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU MEDIUM. Sant\u00e9 signal SLOW. Objectif recommand\u00e9 **z->0.5** (r\u00e8gle fig\u00e9e V56). Horizon ~51 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
+  "generated_at": "2026-11-30 17:18:46 UTC",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "scope_clean": true
 }

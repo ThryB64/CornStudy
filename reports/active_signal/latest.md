@@ -1,16 +1,16 @@
 # Signal actif — rapport V179
 
-_Généré au 2026-11-30 · RESEARCH_ONLY_NOT_TRADING_
+_Généré au 2026-12-01 · RESEARCH_ONLY_NOT_TRADING_
 
-**Statut : SLOW** · entrée 2026-11-11 (SHORT_PREMIUM_MODERATE, z 1.05) · 19 j
+**Statut : ADVERSE_LIKE** · entrée 2026-11-11 (SHORT_PREMIUM_MODERATE, z 1.05) · 20 j
 
 ## Trajectoire
-- basis 97.24 → 104.96 €/t (compression réalisée **-7.72 €/t**)
-- z 1.05 → 1.636 · distance z→0.5 : **1.136** · z→0 : 1.636
-- MFE 0.0 €/t · MAE 11.55 €/t · horizon médian 51 j
+- basis 97.24 → 107.52 €/t (compression réalisée **-10.28 €/t**)
+- z 1.05 → 1.858 · distance z→0.5 : **1.358** · z→0 : 1.858
+- MFE 0.0 €/t · MAE 11.55 €/t · horizon médian 47 j
 
 ## Machine d'état & contexte
-- nature : **PRIME_PHYSICALLY_JUSTIFIED** · cycle : **COMPRESSION_DELAYED**
+- nature : **PRIME_PHYSICALLY_JUSTIFIED** · cycle : **ADVERSE_LIKE**
 - objectif : z->0.5 · qualité : STRONG_SIGNAL · composite : None
 - courbe : NARROWING · tension physique : HIGH · CBOT support : MEDIUM · ADVERSE : LOW
 - météo US : LOW · météo EU : MEDIUM
@@ -32,7 +32,8 @@ _Généré au 2026-11-30 · RESEARCH_ONLY_NOT_TRADING_
 | 2026-11-26 | PROVISIONAL | 108.79 | 2.04 | SHORT_PREMIUM_EXTREME | 157.71 | 6.00 | BACKWARDATION | 0.88 |
 | 2026-11-27 | PROVISIONAL | 107.82 | 1.92 | SHORT_PREMIUM_STRONG | 160.68 | 6.00 | BACKWARDATION | 0.89 |
 | 2026-11-30 | PROVISIONAL | 104.96 | 1.64 | SHORT_PREMIUM_STRONG | 165.79 | 6.75 | BACKWARDATION | 0.89 |
+| 2026-12-01 | PROVISIONAL | 107.52 | 1.86 | SHORT_PREMIUM_STRONG | 165.23 | 5.75 | BACKWARDATION | 0.88 |
 
 ## Warnings
 - prime adossée à une tension physique (backwardation) -> compression plus lente
-- diagnostics périmés (non frais) : ['cot']
+- santé du signal ADVERSE_LIKE (signature lente/adverse)

@@ -1,29 +1,29 @@
 {
   "version": "V179-ACTIVE-SIGNAL-REPORT",
   "verdict": "REPORT_BUILT",
-  "signal_status": "SLOW",
+  "signal_status": "ADVERSE_LIKE",
   "core": {
     "entry_date": "2026-11-11",
-    "current_date": "2026-11-30",
-    "days_since_entry": 19,
+    "current_date": "2026-12-01",
+    "days_since_entry": 20,
     "entry_tier": "SHORT_PREMIUM_MODERATE",
     "current_tier": "SHORT_PREMIUM_STRONG",
     "entry_z": 1.05,
-    "current_z": 1.636,
+    "current_z": 1.858,
     "entry_basis_eur_t": 97.24,
-    "current_basis_eur_t": 104.96,
-    "compression_realized_eur_t": -7.72,
+    "current_basis_eur_t": 107.52,
+    "compression_realized_eur_t": -10.28,
     "mfe_eur_t": 0.0,
     "mae_eur_t": 11.55,
-    "distance_to_z05": 1.136,
-    "distance_to_z0": 1.636,
-    "median_horizon_days": 51
+    "distance_to_z05": 1.358,
+    "distance_to_z0": 1.858,
+    "median_horizon_days": 47
   },
   "state_machine": {
     "prime_nature": "PRIME_PHYSICALLY_JUSTIFIED",
-    "lifecycle_state": "COMPRESSION_DELAYED",
+    "lifecycle_state": "ADVERSE_LIKE",
     "signal_tier": "SHORT_PREMIUM_STRONG",
-    "basis_z": 1.636
+    "basis_z": 1.858
   },
   "context": {
     "objective": "z->0.5",
@@ -190,11 +190,22 @@
       "curve_spread": 6.75,
       "curve_shape": "BACKWARDATION",
       "matif_wheat_corn": 0.8873
+    },
+    {
+      "date": "2026-12-01",
+      "basis": 107.52,
+      "z": 1.858,
+      "tier": "SHORT_PREMIUM_STRONG",
+      "cbot_eur_t": 165.23,
+      "session": "PROVISIONAL",
+      "curve_spread": 5.75,
+      "curve_shape": "BACKWARDATION",
+      "matif_wheat_corn": 0.8827
     }
   ],
   "warnings": [
     "prime adoss\u00e9e \u00e0 une tension physique (backwardation) -> compression plus lente",
-    "diagnostics p\u00e9rim\u00e9s (non frais) : ['cot']"
+    "sant\u00e9 du signal ADVERSE_LIKE (signature lente/adverse)"
   ],
   "status": "RESEARCH_ONLY_NOT_TRADING"
 }

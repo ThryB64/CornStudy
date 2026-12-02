@@ -20,18 +20,18 @@
     "median_horizon_days": 47
   },
   "state_machine": {
-    "prime_nature": "PRIME_PHYSICALLY_JUSTIFIED",
+    "prime_nature": "PRIME_EXCESSIVE",
     "lifecycle_state": "ADVERSE_LIKE",
     "signal_tier": "SHORT_PREMIUM_STRONG",
     "basis_z": 1.858
   },
   "context": {
-    "objective": "z->0.5",
+    "objective": "z->0",
     "signal_quality": "STRONG_SIGNAL",
     "composite_score": null,
     "weather_us": "LOW",
     "weather_eu": "MEDIUM",
-    "physical_tension": "HIGH",
+    "physical_tension": "MEDIUM",
     "curve_trend": "NARROWING",
     "cbot_support": "MEDIUM",
     "adverse_risk": "LOW"
@@ -198,13 +198,12 @@
       "tier": "SHORT_PREMIUM_STRONG",
       "cbot_eur_t": 165.23,
       "session": "PROVISIONAL",
-      "curve_spread": 5.75,
+      "curve_spread": 4.25,
       "curve_shape": "BACKWARDATION",
       "matif_wheat_corn": 0.8827
     }
   ],
   "warnings": [
-    "prime adoss\u00e9e \u00e0 une tension physique (backwardation) -> compression plus lente",
     "sant\u00e9 du signal ADVERSE_LIKE (signature lente/adverse)"
   ],
   "status": "RESEARCH_ONLY_NOT_TRADING"

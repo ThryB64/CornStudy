@@ -1,14 +1,14 @@
 {
   "version": "V42-OFFICIAL-AUTOMATION",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "session_today": "TRADING_SESSION",
   "collect_expected_today": true,
   "monitoring_status": "TRADING_DAY_COLLECT_EXPECTED",
   "market_sessions": {
-    "n_days": 214,
-    "trading_days": 152,
+    "n_days": 215,
+    "trading_days": 153,
     "no_session_days": 62,
-    "last_date": "2026-12-01"
+    "last_date": "2026-12-02"
   },
   "public_backfill_coverage": {
     "version": "V42-PUBLIC-BACKFILL",

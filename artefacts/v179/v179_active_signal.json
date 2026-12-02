@@ -4,37 +4,37 @@
   "signal_status": "ADVERSE_LIKE",
   "core": {
     "entry_date": "2026-11-11",
-    "current_date": "2026-12-01",
-    "days_since_entry": 20,
+    "current_date": "2026-12-02",
+    "days_since_entry": 21,
     "entry_tier": "SHORT_PREMIUM_MODERATE",
-    "current_tier": "SHORT_PREMIUM_STRONG",
+    "current_tier": "SHORT_PREMIUM_MODERATE",
     "entry_z": 1.05,
-    "current_z": 1.858,
+    "current_z": 1.315,
     "entry_basis_eur_t": 97.24,
-    "current_basis_eur_t": 107.52,
-    "compression_realized_eur_t": -10.28,
+    "current_basis_eur_t": 101.8,
+    "compression_realized_eur_t": -4.56,
     "mfe_eur_t": 0.0,
     "mae_eur_t": 11.55,
-    "distance_to_z05": 1.358,
-    "distance_to_z0": 1.858,
+    "distance_to_z05": 0.815,
+    "distance_to_z0": 1.315,
     "median_horizon_days": 47
   },
   "state_machine": {
     "prime_nature": "PRIME_EXCESSIVE",
     "lifecycle_state": "ADVERSE_LIKE",
-    "signal_tier": "SHORT_PREMIUM_STRONG",
-    "basis_z": 1.858
+    "signal_tier": "SHORT_PREMIUM_MODERATE",
+    "basis_z": 1.315
   },
   "context": {
     "objective": "z->0",
-    "signal_quality": "STRONG_SIGNAL",
+    "signal_quality": "CONFIRMED_SIGNAL",
     "composite_score": null,
     "weather_us": "LOW",
     "weather_eu": "MEDIUM",
     "physical_tension": "MEDIUM",
     "curve_trend": "NARROWING",
-    "cbot_support": "MEDIUM",
-    "adverse_risk": "LOW"
+    "cbot_support": "HIGH",
+    "adverse_risk": "MEDIUM"
   },
   "daily_table": [
     {
@@ -201,6 +201,17 @@
       "curve_spread": 4.25,
       "curve_shape": "BACKWARDATION",
       "matif_wheat_corn": 0.8827
+    },
+    {
+      "date": "2026-12-02",
+      "basis": 101.8,
+      "z": 1.315,
+      "tier": "SHORT_PREMIUM_MODERATE",
+      "cbot_eur_t": 169.45,
+      "session": "PROVISIONAL",
+      "curve_spread": 4.25,
+      "curve_shape": "BACKWARDATION",
+      "matif_wheat_corn": 0.8912
     }
   ],
   "warnings": [

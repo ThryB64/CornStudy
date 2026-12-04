@@ -215,3 +215,4 @@ date,weekday,session,trading_session
 2026-12-01,Tuesday,TRADING_SESSION,True
 2026-12-02,Wednesday,TRADING_SESSION,True
 2026-12-03,Thursday,TRADING_SESSION,True
+2026-12-04,Friday,TRADING_SESSION,True

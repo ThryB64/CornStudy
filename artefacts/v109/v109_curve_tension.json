@@ -12,7 +12,7 @@
     "curve_shape": "BACKWARDATION",
     "nov_mar_spread": -2.5,
     "most_liquid_contract": "EMA_H2027",
-    "front_oi": 23399
+    "front_oi": 23184
   },
   "components": {
     "backwardation": 1,

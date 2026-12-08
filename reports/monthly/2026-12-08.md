@@ -1,6 +1,6 @@
 # Rapport forward mensuel v2 — 2026-12-08
 
-_Généré 2026-12-08 06:12:29 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-08 17:00:30 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 - **Jours officiels** : 138 (2026-05-29 → 2026-12-08)
 - **Tiers** : {'SHORT_PREMIUM_MODERATE': 68, 'NO_SIGNAL': 64, 'SHORT_PREMIUM_STRONG': 56, 'SHORT_PREMIUM_EXTREME': 35}
@@ -9,7 +9,7 @@ _Généré 2026-12-08 06:12:29 UTC · RESEARCH_ONLY_NOT_TRADING_
 - **Signal actif (V124)** : ADVERSE_LIKE · MFE 0.0 · MAE 11.55
 - **Courbe (V125)** : tendance NARROWING · tension MEDIUM
 - **Substitution MATIF (V126)** : ratio 0.8957
-- **Météo US (V127)** : None
+- **Météo US (V127)** : LOW
 - **Proxy/officiel (V103)** : None
 - **Avant bilan sérieux** : ~0.0 mois
 

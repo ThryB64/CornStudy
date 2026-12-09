@@ -4,8 +4,8 @@
   "gate_days": 5,
   "layers": {
     "cbot": {
-      "as_of": "2026-12-08",
-      "lag_days": 0,
+      "as_of": "2026-12-09",
+      "lag_days": -1,
       "fresh": true,
       "action": "ACTIVE"
     },

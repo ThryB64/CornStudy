@@ -11,7 +11,7 @@
   "LIFECYCLE_STATE": "NO_ACTIVE_SIGNAL",
   "HEADLINE_STATE": "NO_ACTIVE_SIGNAL",
   "SIGNAL_QUALITY": "NONE",
-  "COMPOSITE_SCORE": 1,
+  "COMPOSITE_SCORE": 0,
   "WATCH_STATE": "PRE_SIGNAL",
   "TARGET_RECOMMENDATION": "UNKNOWN",
   "HORIZON_ESTIMATE": {
@@ -26,7 +26,7 @@
       "fresh": false
     },
     "CBOT_SUPPORT": {
-      "value": "LOW",
+      "value": "MEDIUM",
       "fresh": true
     },
     "PHYSICAL_TENSION": {
@@ -58,7 +58,7 @@
     "sant\u00e9 du signal ADVERSE_LIKE (signature lente/adverse)"
   ],
   "consistency": {
-    "verdict": "LIVE_SIGNAL_CONSISTENT",
+    "verdict": "LIVE_SIGNAL_INCONSISTENT",
     "reference_date": "2026-12-08",
     "stale_authoritative_layers": [],
     "stale_reporting_only_layers": [
@@ -98,8 +98,8 @@
     "farmer_backtest.py",
     "asymmetric_module.py"
   ],
-  "explanation": "Prime NO_SIGNAL (basis 97.62 \u20ac/t, z 0.907, official_rolling). Contexte : ADVERSE UNKNOWN, CBOT_SUPPORT LOW, PHYSICAL_TENSION UNKNOWN (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU LOW. Sant\u00e9 signal ADVERSE_LIKE. Objectif recommand\u00e9 **UNKNOWN** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
-  "generated_at": "2026-12-08 17:01:19 UTC",
+  "explanation": "Prime NO_SIGNAL (basis 97.62 \u20ac/t, z 0.907, official_rolling). Contexte : ADVERSE UNKNOWN, CBOT_SUPPORT MEDIUM, PHYSICAL_TENSION UNKNOWN (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU LOW. Sant\u00e9 signal ADVERSE_LIKE. Objectif recommand\u00e9 **UNKNOWN** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
+  "generated_at": "2026-12-09 03:53:43 UTC",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "scope_clean": true
 }

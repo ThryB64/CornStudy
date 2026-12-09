@@ -1,9 +1,9 @@
 {
   "version": "V122-CONSISTENCY",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "reference_date": "2026-12-08",
   "reference_signal_tier": "NO_SIGNAL",
-  "reference_record_status": "PROVISIONAL",
+  "reference_record_status": "FINAL",
   "layers_checked": [
     {
       "layer": "v101",
@@ -18,11 +18,17 @@
     {
       "layer": "daily_latest",
       "as_of": "2026-12-08",
-      "signal_tier": "NO_SIGNAL"
+      "signal_tier": "SHORT_PREMIUM_MODERATE"
     }
   ],
   "duplicate_dates": [],
-  "mismatched_layers": [],
+  "mismatched_layers": [
+    {
+      "layer": "daily_latest",
+      "as_of": "2026-12-08",
+      "signal_tier": "SHORT_PREMIUM_MODERATE"
+    }
+  ],
   "stale_layers": [
     {
       "layer": "v101",
@@ -35,42 +41,15 @@
       "signal_tier": "SHORT_PREMIUM_EXTREME"
     }
   ],
-  "consistent": true,
-  "verdict": "LIVE_SIGNAL_CONSISTENT",
+  "consistent": false,
+  "verdict": "LIVE_SIGNAL_INCONSISTENT",
   "n_revisions_logged": 22,
-  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-08, NO_SIGNAL, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
+  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-08, NO_SIGNAL, FINAL). Incoh\u00e9rences : doublons [], couches divergentes ['daily_latest'].",
   "note": "R\u00e9vision audit\u00e9e du jour courant uniquement (PROVISIONAL) ; pass\u00e9 FINAL immuable. CONTEXTE de coh\u00e9rence, jamais un veto.",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "revision": {
-    "status": "CHANGES_DETECTED_APPEND_ONLY",
+    "status": "REFUSED_FINAL",
     "price_date": "2026-12-08",
-    "changes": {
-      "cbot_cents_bu": {
-        "old": 459.0,
-        "new": 455.75
-      },
-      "eurusd": {
-        "old": 1.0877,
-        "new": 1.0871
-      },
-      "cbot_eur_t": {
-        "old": 166.13,
-        "new": 165.05
-      },
-      "basis_official_eur_t": {
-        "old": 97.62,
-        "new": 98.7
-      },
-      "basis_z_used": {
-        "old": 0.907,
-        "new": 1.002
-      },
-      "signal_tier": {
-        "old": "NO_SIGNAL",
-        "new": "SHORT_PREMIUM_MODERATE"
-      }
-    },
-    "new_signal_tier": "SHORT_PREMIUM_MODERATE",
-    "note": "journal NON modifi\u00e9 (V27 seul writer, append-only V150)"
+    "note": "Date settl\u00e9e (pass\u00e9e) immuable : on ne r\u00e9\u00e9crit jamais le pass\u00e9 (anti look-ahead)."
   }
 }

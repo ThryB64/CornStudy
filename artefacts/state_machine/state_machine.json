@@ -15,7 +15,7 @@
   "headline_state": "NO_ACTIVE_SIGNAL",
   "watch_state": "PRE_SIGNAL",
   "signal_quality": "NONE",
-  "composite_score": 1,
+  "composite_score": 0,
   "interpretation": "Au 2026-12-08 : NO_SIGNAL (z 0.907). Nature **NO_SIGNAL** (tension NO_SIGNAL), cycle de vie **NO_ACTIVE_SIGNAL** (sant\u00e9 ADVERSE_LIKE, compression -3.4). \u00c9tat headline : **NO_ACTIVE_SIGNAL**. La machine d'\u00e9tat situe le signal dans son cycle (pas seulement oui/non), \u00e0 partir de briques existantes.",
   "note": "Aucun fit ; r\u00e8gles sur diagnostics V124/V109/V125. Contexte, jamais un veto. Se densifie forward.",
   "status": "RESEARCH_ONLY_NOT_TRADING"

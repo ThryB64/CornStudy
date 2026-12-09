@@ -1,5 +1,5 @@
 # 📊 Dashboard indicateur premium v4 — 2026-12-08
-_Généré 2026-12-08 17:00:30 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-09 03:52:22 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **NO_SIGNAL** · basis 97.62 €/t · z 0.907 (official_rolling)
@@ -8,11 +8,11 @@ _Généré 2026-12-08 17:00:30 UTC · RESEARCH_ONLY_NOT_TRADING_
 - Qualité : **NONE**
 
 ## Contexte
-- ADVERSE_RISK UNKNOWN (stale) · CBOT_SUPPORT LOW · PHYSICAL_TENSION UNKNOWN (stale)
+- ADVERSE_RISK UNKNOWN (stale) · CBOT_SUPPORT MEDIUM · PHYSICAL_TENSION UNKNOWN (stale)
 - Substitution DATA_BLOCKED · courbe NARROWING · santé ADVERSE_LIKE
 
 ## Qualité & jalons
-- Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True
+- Cohérence LIVE_SIGNAL_INCONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True
 - Diagnostics bloqués (stale) : aucun · couches reporting-only en retard : ['v101', 'v99']
 - Jours officiels 138 · prochain jalon 180 (bilan forward) · z rolling officiel True
 

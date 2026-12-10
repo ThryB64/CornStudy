@@ -1,21 +1,21 @@
 # 📊 Dashboard indicateur premium v5 — 2026-12-10
-_Généré 2026-12-10 07:49:28 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-10 21:12:50 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
-- **SHORT_PREMIUM_MODERATE** · basis 99.15 €/t · z 1.039 (official_rolling)
-- Baseline vs confirmé : **BASELINE z>1 ACTIVE · non confirmé (<1.2)** · qualité **BASELINE_SIGNAL** · score composite **1/5** (V176, qualifie sans remplacer la baseline)
+- **SHORT_PREMIUM_MODERATE** · basis 102.14 €/t · z 1.307 (official_rolling)
+- Baseline vs confirmé : **BASELINE z>1 ACTIVE · CONFIRMÉ z≥1.2** · qualité **CONFIRMED_SIGNAL** · score composite **1/5** (V176, qualifie sans remplacer la baseline)
 - Machine d'état : **PRIME_EXCESSIVE** · nature **PRIME_EXCESSIVE** · cycle **ACTIVE_EARLY**
 - Objectif **z->0.5** · horizon ~47 j
 
 ## Signal actif (V124/V179)
 - Entrée 2026-12-10 (z 1.039) · 0 j · statut **ACTIVE_EARLY**
-- Compression réalisée **0.0 €/t** · MFE 0.0 · MAE 0.0 · distance z→0.5 : 0.539
+- Compression réalisée **-2.99 €/t** · MFE 0.0 · MAE 2.99 · distance z→0.5 : 0.807
 
 ## Contexte marché
-- Courbe EMA : NARROWING (spread front-next 3.5 €/t, BACKWARDATION)
+- Courbe EMA : NARROWING (spread front-next 3.75 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.882 · substitution DATA_BLOCKED
 - CBOT_SUPPORT LOW · ADVERSE_RISK MEDIUM · PHYSICAL_TENSION MEDIUM
-- Météo US UNKNOWN (stale) · Météo EU LOW
+- Météo US LOW · Météo EU UNKNOWN (stale)
 
 ## Officiel / proxy & jalons
 - Jours officiels **140** · prochain jalon **180** (bilan forward) · z rolling officiel True

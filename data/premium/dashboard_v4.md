@@ -1,11 +1,11 @@
 # 📊 Dashboard indicateur premium v4 — 2026-12-11
-_Généré 2026-12-11 09:20:47 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-11 22:15:33 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
-- **SHORT_PREMIUM_MODERATE** · basis 102.46 €/t · z 1.328 (official_rolling)
+- **SHORT_PREMIUM_MODERATE** · basis 99.84 €/t · z 1.082 (official_rolling)
 - État : **PRIME_EXCESSIVE** (nature PRIME_EXCESSIVE, cycle ACTIVE_EARLY)
 - Objectif : **z->0.5** · horizon ~47 j
-- Qualité : **CONFIRMED_SIGNAL**
+- Qualité : **BASELINE_SIGNAL**
 
 ## Contexte
 - ADVERSE_RISK MEDIUM · CBOT_SUPPORT LOW · PHYSICAL_TENSION MEDIUM
@@ -13,7 +13,7 @@ _Généré 2026-12-11 09:20:47 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Qualité & jalons
 - Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True
-- Diagnostics bloqués (stale) : aucun · couches reporting-only en retard : ['v101', 'v99', 'daily_latest']
+- Diagnostics bloqués (stale) : aucun · couches reporting-only en retard : ['v101', 'v99']
 - Jours officiels 141 · prochain jalon 180 (bilan forward) · z rolling officiel True
 
 _Warnings : []_

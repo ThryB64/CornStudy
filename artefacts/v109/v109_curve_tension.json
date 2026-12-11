@@ -1,7 +1,7 @@
 {
   "version": "V109-EMA-CURVE-TENSION",
-  "as_of_curve": "2026-12-10",
-  "basis_z_official": 1.307,
+  "as_of_curve": "2026-12-11",
+  "basis_z_official": 1.328,
   "curve": {
     "front_contract": "EMA_H2027",
     "front_settle": 265.25,

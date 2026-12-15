@@ -1,9 +1,9 @@
-# 📊 Dashboard indicateur premium v5 — 2026-12-14
-_Généré 2026-12-14 23:10:10 UTC · RESEARCH_ONLY_NOT_TRADING_
+# 📊 Dashboard indicateur premium v5 — 2026-12-15
+_Généré 2026-12-15 14:18:09 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
-- **NO_SIGNAL** · basis 97.93 €/t · z 0.903 (official_rolling)
-- Baseline vs confirmé : **sous baseline · non confirmé (<1.2)** · qualité **NONE** · score composite **1/5** (V176, qualifie sans remplacer la baseline)
+- **NO_SIGNAL** · basis 98.06 €/t · z 0.911 (official_rolling)
+- Baseline vs confirmé : **sous baseline · non confirmé (<1.2)** · qualité **NONE** · score composite **0/5** (V176, qualifie sans remplacer la baseline)
 - Machine d'état : **NO_ACTIVE_SIGNAL** · nature **NO_SIGNAL** · cycle **NO_ACTIVE_SIGNAL**
 - Objectif **UNKNOWN** · horizon ~47 j
 
@@ -15,12 +15,12 @@ _Généré 2026-12-14 23:10:10 UTC · RESEARCH_ONLY_NOT_TRADING_
 - Courbe EMA : NARROWING (spread front-next 3.25 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.902 · substitution DATA_BLOCKED
 - CBOT_SUPPORT LOW · ADVERSE_RISK UNKNOWN (stale) · PHYSICAL_TENSION UNKNOWN (stale)
-- Météo US UNKNOWN (stale) · Météo EU LOW
+- Météo US LOW · Météo EU LOW
 
 ## Officiel / proxy & jalons
-- Jours officiels **142** · prochain jalon **180** (bilan forward) · z rolling officiel True
+- Jours officiels **143** · prochain jalon **180** (bilan forward) · z rolling officiel True
 - Validation V178 (40 j) : **PROXY_RESEARCH_ONLY** · paires proxy↔officiel 61
-- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'ACCUMULATING 142/150', 'V168_MATIF': 'ACCUMULATING 141/150', 'V155_SUMMER': 'TRIGGERED 279/150'}
+- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'ACCUMULATING 143/150', 'V168_MATIF': 'ACCUMULATING 142/150', 'V155_SUMMER': 'TRIGGERED 280/150'}
 
 ## Santé du système
 - Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True

@@ -1,26 +1,26 @@
-# 📊 Dashboard indicateur premium v5 — 2026-12-15
-_Généré 2026-12-16 01:36:57 UTC · RESEARCH_ONLY_NOT_TRADING_
+# 📊 Dashboard indicateur premium v5 — 2026-12-16
+_Généré 2026-12-16 08:47:07 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
-- **NO_SIGNAL** · basis 98.06 €/t · z 0.911 (official_rolling)
-- Baseline vs confirmé : **sous baseline · non confirmé (<1.2)** · qualité **NONE** · score composite **0/5** (V176, qualifie sans remplacer la baseline)
-- Machine d'état : **NO_ACTIVE_SIGNAL** · nature **NO_SIGNAL** · cycle **NO_ACTIVE_SIGNAL**
-- Objectif **UNKNOWN** · horizon ~47 j
+- **SHORT_PREMIUM_MODERATE** · basis 99.89 €/t · z 1.074 (official_rolling)
+- Baseline vs confirmé : **BASELINE z>1 ACTIVE · non confirmé (<1.2)** · qualité **BASELINE_SIGNAL** · score composite **0/5** (V176, qualifie sans remplacer la baseline)
+- Machine d'état : **PRIME_EXCESSIVE** · nature **PRIME_EXCESSIVE** · cycle **ACTIVE_EARLY**
+- Objectif **z->0.5** · horizon ~47 j
 
 ## Signal actif (V124/V179)
-- Entrée 2026-12-10 (z 1.039) · 1 j · statut **ACTIVE_EARLY**
-- Compression réalisée **-0.69 €/t** · MFE 0.0 · MAE 3.31 · distance z→0.5 : 0.582
+- Entrée 2026-12-16 (z 1.074) · 0 j · statut **ACTIVE_EARLY**
+- Compression réalisée **0.0 €/t** · MFE 0.0 · MAE 0.0 · distance z→0.5 : 0.574
 
 ## Contexte marché
 - Courbe EMA : NARROWING (spread front-next 2.5 €/t, BACKWARDATION)
-- MATIF blé/maïs : 0.902 · substitution DATA_BLOCKED
-- CBOT_SUPPORT LOW · ADVERSE_RISK UNKNOWN (stale) · PHYSICAL_TENSION UNKNOWN (stale)
-- Météo US UNKNOWN (stale) · Météo EU LOW
+- MATIF blé/maïs : 0.894 · substitution DATA_BLOCKED
+- CBOT_SUPPORT LOW · ADVERSE_RISK MEDIUM · PHYSICAL_TENSION MEDIUM
+- Météo US LOW · Météo EU LOW
 
 ## Officiel / proxy & jalons
-- Jours officiels **143** · prochain jalon **180** (bilan forward) · z rolling officiel True
+- Jours officiels **144** · prochain jalon **180** (bilan forward) · z rolling officiel True
 - Validation V178 (40 j) : **PROXY_RESEARCH_ONLY** · paires proxy↔officiel 61
-- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'ACCUMULATING 143/150', 'V168_MATIF': 'ACCUMULATING 142/150', 'V155_SUMMER': 'TRIGGERED 281/150'}
+- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'ACCUMULATING 144/150', 'V168_MATIF': 'ACCUMULATING 143/150', 'V155_SUMMER': 'TRIGGERED 281/150'}
 
 ## Santé du système
 - Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True

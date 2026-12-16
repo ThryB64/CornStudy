@@ -1,5 +1,5 @@
 # 📊 Dashboard indicateur premium v4 — 2026-12-15
-_Généré 2026-12-15 14:17:00 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-16 01:29:09 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **NO_SIGNAL** · basis 98.06 €/t · z 0.911 (official_rolling)
@@ -13,7 +13,7 @@ _Généré 2026-12-15 14:17:00 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Qualité & jalons
 - Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True
-- Diagnostics bloqués (stale) : aucun · couches reporting-only en retard : ['v101', 'v99', 'daily_latest']
+- Diagnostics bloqués (stale) : aucun · couches reporting-only en retard : ['v101', 'v99']
 - Jours officiels 143 · prochain jalon 180 (bilan forward) · z rolling officiel True
 
 _Warnings : []_

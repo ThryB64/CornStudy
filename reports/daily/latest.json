@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-15 14:16:56 UTC",
-  "as_of": "2026-12-15",
-  "mode": "main",
+  "ran_at": "2026-12-16 01:27:03 UTC",
+  "as_of": "2026-12-16",
+  "mode": "retry",
   "session_today": "TRADING_SESSION",
   "official_snapshot": {
     "status": "OK",
     "price_date": "2026-12-15",
     "n_contracts": 10,
-    "n_added": 10,
+    "n_added": 0,
     "n_total": 1430,
     "path": "/home/runner/work/CornStudy/CornStudy/data/raw/euronext_ema_official/official_daily.parquet",
     "most_liquid": "EMA_H2027"
@@ -19,34 +19,37 @@
       "verdict": "OFFICIAL_SIGNAL_COMPUTED",
       "price_date": "2026-12-15",
       "official_front_contract": "EMA_H2027",
-      "official_front_settlement": 261.25,
+      "official_front_settlement": 262.0,
       "official_front_oi": 22482,
-      "cbot_cents_bu": 445.25,
-      "eurusd": 1.0741,
-      "cbot_eur_t": 163.19,
-      "basis_official_eur_t": 98.06,
-      "basis_z_official_implied": 3.771,
-      "basis_z_official_rolling": 0.911,
-      "basis_z_used": 0.911,
+      "cbot_cents_bu": 442.25,
+      "eurusd": 1.0764,
+      "cbot_eur_t": 161.74,
+      "basis_official_eur_t": 100.26,
+      "basis_z_official_implied": 3.943,
+      "basis_z_official_rolling": 1.108,
+      "basis_z_used": 1.108,
       "z_source": "official_rolling",
-      "signal_tier": "NO_SIGNAL",
+      "signal_tier": "SHORT_PREMIUM_MODERATE",
       "objective_prudent": "z->0.5",
       "objective_full": "z->0",
       "stop_eur_t": -20.0,
       "median_horizon_days": 47,
-      "non_reversion_risk": "",
+      "non_reversion_risk": "low",
       "curve_shape": "BACKWARDATION",
-      "curve_overall": "MOSTLY_BACKWARDATION",
+      "curve_overall": "MIXED",
       "most_liquid_contract": "EMA_H2027",
-      "warnings": [],
+      "warnings": [
+        "BACKWARDATION_SLOWER_COMPRESSION"
+      ],
       "status": "RESEARCH_ONLY_NOT_TRADING"
     },
     "journal_append": {
-      "status": "APPENDED",
+      "status": "ALREADY_LOGGED",
       "price_date": "2026-12-15",
-      "record_status": "PROVISIONAL",
       "n_total": 230,
-      "signal_tier": "NO_SIGNAL"
+      "existing_status": [
+        "PROVISIONAL"
+      ]
     },
     "journal_summary": {
       "version": "V27-JOURNAL-SUMMARY",
@@ -79,15 +82,15 @@
   },
   "automation": {
     "version": "V42-OFFICIAL-AUTOMATION",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "session_today": "TRADING_SESSION",
     "collect_expected_today": true,
     "monitoring_status": "TRADING_DAY_COLLECT_EXPECTED",
     "market_sessions": {
-      "n_days": 228,
-      "trading_days": 162,
+      "n_days": 229,
+      "trading_days": 163,
       "no_session_days": 66,
-      "last_date": "2026-12-15"
+      "last_date": "2026-12-16"
     },
     "public_backfill_coverage": {
       "version": "V42-PUBLIC-BACKFILL",
@@ -137,33 +140,31 @@
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
   "weather_forecast": {
-    "issue_date": "2026-12-15",
-    "status": "OK",
-    "forecast_stress_us": 4.342,
-    "forecast_peak_tmax_us": 10.39,
-    "forecast_consecutive_hot_days_us": 0,
-    "n_rows_us": 600,
-    "forecast_stress_eu": 7.853,
-    "forecast_peak_tmax_eu": 10.93,
+    "issue_date": "2026-12-16",
+    "status": "PARTIAL_OR_BLOCKED",
+    "forecast_stress_us": null,
+    "error_us": "NotImplementedError: open-meteo forecast indisponible (r\u00e9seau ?): <urlopen error _ssl.c:994: The hand",
+    "forecast_stress_eu": 7.386,
+    "forecast_peak_tmax_eu": 10.74,
     "forecast_consecutive_hot_days_eu": 0,
-    "n_rows_eu": 420,
-    "journal": "APPENDED"
+    "n_rows_eu": 392
   },
   "matif_ratio": {
     "status": "OK",
     "price_date": "2026-12-15",
     "matif_wheat_contract": "EBM_H2027",
-    "matif_wheat_settle": 235.75,
+    "matif_wheat_settle": 234.25,
     "matif_corn_contract": "EMA_H2027",
-    "matif_corn_settle": 261.25,
-    "matif_wheat_corn_ratio": 0.9024,
-    "appended": true
+    "matif_corn_settle": 262.0,
+    "matif_wheat_corn_ratio": 0.8941,
+    "appended": false,
+    "reason": "d\u00e9j\u00e0 journalis\u00e9"
   },
   "context_refresh": {
     "version": "V107-CONTEXT-REFRESH",
     "signal_date": "2026-12-15",
-    "market_data_date": "2026-12-15",
-    "context_lag_days": 0,
+    "market_data_date": "2026-12-16",
+    "context_lag_days": -1,
     "fresh_within_gate": true,
     "cbot_support_v2_live": "LOW",
     "cbot_support_score": 0,
@@ -193,7 +194,7 @@
       "PHYSICAL_TENSION (courbe EMA officielle)"
     ],
     "verdict": "CONTEXT_REFRESHED_FRESH",
-    "interpretation": "Contexte MARCH\u00c9 rafra\u00eechi au 2026-12-15 (signal officiel 2026-12-15, retard 0 j). CBOT_SUPPORT v2 live = **LOW** (recalcul\u00e9 sur ZC/ZW/ZS 2026, le facteur PIVOT). Les diagnostics d\u00e9pendant de la courbe EMA officielle / du basis historique restent en retard tant que la courbe officielle ne s'accumule pas. Le retard de 311 j sur le pivot CBOT_SUPPORT est ainsi LEV\u00c9.",
+    "interpretation": "Contexte MARCH\u00c9 rafra\u00eechi au 2026-12-16 (signal officiel 2026-12-15, retard -1 j). CBOT_SUPPORT v2 live = **LOW** (recalcul\u00e9 sur ZC/ZW/ZS 2026, le facteur PIVOT). Les diagnostics d\u00e9pendant de la courbe EMA officielle / du basis historique restent en retard tant que la courbe officielle ne s'accumule pas. Le retard de 311 j sur le pivot CBOT_SUPPORT est ainsi LEV\u00c9.",
     "note": "Donn\u00e9es Yahoo 5 ans, d\u00e9riv\u00e9es sma50/logret/vol calcul\u00e9es sur la s\u00e9rie fra\u00eeche. ENSO optionnel.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
@@ -202,7 +203,7 @@
     "signal_date": "2026-12-15",
     "basis_z_official": 0.911,
     "basis_official_eur_t": 98.06,
-    "cbot_eur_t_reconstructed_last": 163.19,
+    "cbot_eur_t_reconstructed_last": 161.74,
     "cbot_eur_t_validation": [
       {
         "date": "2026-05-29",
@@ -1535,17 +1536,11 @@
         "reconstructed": 155.23,
         "official_journal": 163.32,
         "abs_err": 8.09
-      },
-      {
-        "date": "2026-12-15",
-        "reconstructed": 163.19,
-        "official_journal": 163.19,
-        "abs_err": 0.0
       }
     ],
-    "reconstruction_mean_abs_err_eur_t": 4.69,
+    "reconstruction_mean_abs_err_eur_t": 4.71,
     "reconstruction_ok": false,
-    "wheat_corn_z_live": -0.28,
+    "wheat_corn_z_live": -0.048,
     "substitution_residual_z_live": null,
     "adverse_risk_live": "NO_SIGNAL",
     "adverse_risk_components": {
@@ -1553,7 +1548,7 @@
       "high_substitution_wc_z_gt_0p5": 0
     },
     "verdict": "PARTIAL_OR_RECON_WEAK",
-    "interpretation": "CBOT_eur_t reconstruit (ZC=F+EUR/USD, conversion *39.3679) valid\u00e9 contre le journal officiel : erreur moyenne 4.69 \u20ac/t (ok=False). ADVERSE_RISK live = **NO_SIGNAL** (prime mod\u00e9r\u00e9e=0, r\u00e9sidu bas=None, substitution haute=0). Le basis_z officiel (0.911) \u00e9tant EXTR\u00caME (>1.5), la prime n'est pas 'mod\u00e9r\u00e9e' -> composant V32 inactif. D\u00e9bloque ADVERSE_RISK live ; PHYSICAL_TENSION reste en attente de la courbe EMA officielle.",
+    "interpretation": "CBOT_eur_t reconstruit (ZC=F+EUR/USD, conversion *39.3679) valid\u00e9 contre le journal officiel : erreur moyenne 4.71 \u20ac/t (ok=False). ADVERSE_RISK live = **NO_SIGNAL** (prime mod\u00e9r\u00e9e=0, r\u00e9sidu bas=None, substitution haute=0). Le basis_z officiel (0.911) \u00e9tant EXTR\u00caME (>1.5), la prime n'est pas 'mod\u00e9r\u00e9e' -> composant V32 inactif. D\u00e9bloque ADVERSE_RISK live ; PHYSICAL_TENSION reste en attente de la courbe EMA officielle.",
     "note": "R\u00e9sidu substitution = r\u00e9gression basis_z~wc_z ajust\u00e9e sur le master, appliqu\u00e9e au point live (z-scores, scale-consistant). CONTEXTE, jamais un veto.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
@@ -1563,13 +1558,13 @@
     "basis_z_official": 0.911,
     "curve": {
       "front_contract": "EMA_H2027",
-      "front_settle": 261.25,
+      "front_settle": 262.0,
       "next_contract": "EMA_M2027",
-      "next_settle": 258.0,
-      "front_next_spread": 3.25,
+      "next_settle": 259.5,
+      "front_next_spread": 2.5,
       "backwardation": true,
       "curve_shape": "BACKWARDATION",
-      "nov_mar_spread": -2.75,
+      "nov_mar_spread": -3.0,
       "most_liquid_contract": "EMA_H2027",
       "front_oi": 22482
     },
@@ -1579,7 +1574,7 @@
     },
     "physical_tension_live": "NO_SIGNAL",
     "verdict": "NO_ACTIVE_SIGNAL",
-    "interpretation": "Courbe EMA officielle live : front EMA_H2027 261.25 vs EMA_M2027 258.0 -> spread 3.25 \u20ac/t (BACKWARDATION). PHYSICAL_TENSION live = **NO_SIGNAL**. Une backwardation marqu\u00e9e (vieille r\u00e9colte ch\u00e8re vs nouvelle) traduit une tension physique R\u00c9ELLE -> la prime EMA haute est alors JUSTIFI\u00c9E, compression plus lente, objectif PRUDENT z\u21920.5 (V56). Un contango la rendrait plus probablement anomalie compressible (z\u21920).",
+    "interpretation": "Courbe EMA officielle live : front EMA_H2027 262.0 vs EMA_M2027 259.5 -> spread 2.5 \u20ac/t (BACKWARDATION). PHYSICAL_TENSION live = **NO_SIGNAL**. Une backwardation marqu\u00e9e (vieille r\u00e9colte ch\u00e8re vs nouvelle) traduit une tension physique R\u00c9ELLE -> la prime EMA haute est alors JUSTIFI\u00c9E, compression plus lente, objectif PRUDENT z\u21920.5 (V56). Un contango la rendrait plus probablement anomalie compressible (z\u21920).",
     "note": "Snapshot officiel du jour. PHYSICAL_TENSION live d\u00e9sormais disponible (dernier diagnostic en retard d\u00e9bloqu\u00e9). CONTEXTE, jamais un veto.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
@@ -1590,14 +1585,14 @@
     "first_date": "2026-05-29",
     "last_date": "2026-12-15",
     "last_front_contract": "EMA_H2027",
-    "last_front_next_spread": 3.25,
-    "last_nov_mar_spread": -2.75,
+    "last_front_next_spread": 2.5,
+    "last_nov_mar_spread": -3.0,
     "last_curve_shape": "BACKWARDATION",
     "spread_first": 15.25,
-    "spread_delta": -12.0,
+    "spread_delta": -12.75,
     "spread_trend": "NARROWING",
     "physical_tension_tier": "MEDIUM",
-    "interpretation": "143 jours de courbe accumul\u00e9s. Spread front-next 15.25\u21923.25 \u20ac/t (\u0394 -12.0, NARROWING), structure BACKWARDATION. PHYSICAL_TENSION structurelle = **MEDIUM**. La backwardation se D\u00c9TEND : la tension reflue, la prime devient plus probablement compressible -> objectif complet z\u21920 envisageable.",
+    "interpretation": "143 jours de courbe accumul\u00e9s. Spread front-next 15.25\u21922.5 \u20ac/t (\u0394 -12.75, NARROWING), structure BACKWARDATION. PHYSICAL_TENSION structurelle = **MEDIUM**. La backwardation se D\u00c9TEND : la tension reflue, la prime devient plus probablement compressible -> objectif complet z\u21920 envisageable.",
     "note": "Lit l'historique accumul\u00e9 (append-only) ; compl\u00e8te V109 (snapshot live) par la DYNAMIQUE. Se densifie en forward. ADD_TO_DAILY_REPORT.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
@@ -1618,40 +1613,20 @@
   "weather_extremes": {
     "us": {
       "version": "V127-WEATHER-EXTREMES",
-      "verdict": "WEATHER_WARNING_READY",
+      "verdict": "NO_FORECAST_DATA",
       "region": "us",
-      "issue_date": "2026-12-15",
-      "heat_days_gt32": 0,
-      "heat_days_gt35": 0,
-      "precip_total_mm": 15.5,
-      "dry_deficit": 0,
-      "uncertainty_tmax_std": 4.71,
-      "pheno_window": 0,
-      "stress_score": 0,
-      "stress_tier": "LOW",
-      "revision_vs_prev": {
-        "d_heat32": 0,
-        "d_heat35": 0,
-        "d_score": 0,
-        "since_issue": "2026-12-11"
-      },
-      "revision_status": "OK",
-      "channel": "CBOT_SUPPORT",
-      "journal_appended": true,
-      "interpretation": "Pr\u00e9vision 16 j (US) \u00e9mise 2026-12-15 : 0 j >32\u00b0C, 0 j >35\u00b0C, pluie 15.5 mm (d\u00e9ficit=0), incertitude 4.71\u00b0C. WEATHER_WARNING **LOW** -> canal CBOT_SUPPORT. R\u00e9vision vs 2026-12-11 : \u0394score 0. Rappel V45 : le r\u00e9alis\u00e9 ne pr\u00e9dit pas le CBOT -> ceci est un WARNING d'anticipation, jamais un pr\u00e9dicteur de timing ni un veto.",
-      "note": "Forecast dat\u00e9 \u00e0 l'\u00e9mission, anti-leakage, append-only. R\u00e9visions = \u0394 vs \u00e9mission pr\u00e9c\u00e9dente (archive multi-lead via historical-forecast = best-effort, souvent DATA_BLOCKED par timeout).",
-      "status": "RESEARCH_ONLY_NOT_TRADING"
+      "reason": "NotImplementedError: open-meteo forecast indisponible (r\u00e9seau ?): <urlopen error _ssl.c:994: The hand"
     },
     "eu": {
       "version": "V127-WEATHER-EXTREMES",
       "verdict": "WEATHER_WARNING_READY",
       "region": "eu",
-      "issue_date": "2026-12-15",
+      "issue_date": "2026-12-16",
       "heat_days_gt32": 0,
       "heat_days_gt35": 0,
-      "precip_total_mm": 30.3,
+      "precip_total_mm": 23.3,
       "dry_deficit": 0,
-      "uncertainty_tmax_std": 2.95,
+      "uncertainty_tmax_std": 2.85,
       "pheno_window": 0,
       "stress_score": 0,
       "stress_tier": "LOW",
@@ -1659,12 +1634,12 @@
         "d_heat32": 0,
         "d_heat35": 0,
         "d_score": 0,
-        "since_issue": "2026-12-14"
+        "since_issue": "2026-12-15"
       },
       "revision_status": "OK",
       "channel": "PHYSICAL_TENSION/ADVERSE_RISK",
       "journal_appended": true,
-      "interpretation": "Pr\u00e9vision 16 j (EU) \u00e9mise 2026-12-15 : 0 j >32\u00b0C, 0 j >35\u00b0C, pluie 30.3 mm (d\u00e9ficit=0), incertitude 2.95\u00b0C. WEATHER_WARNING **LOW** -> canal PHYSICAL_TENSION/ADVERSE_RISK. R\u00e9vision vs 2026-12-14 : \u0394score 0. Rappel V45 : le r\u00e9alis\u00e9 ne pr\u00e9dit pas le CBOT -> ceci est un WARNING d'anticipation, jamais un pr\u00e9dicteur de timing ni un veto.",
+      "interpretation": "Pr\u00e9vision 16 j (EU) \u00e9mise 2026-12-16 : 0 j >32\u00b0C, 0 j >35\u00b0C, pluie 23.3 mm (d\u00e9ficit=0), incertitude 2.85\u00b0C. WEATHER_WARNING **LOW** -> canal PHYSICAL_TENSION/ADVERSE_RISK. R\u00e9vision vs 2026-12-15 : \u0394score 0. Rappel V45 : le r\u00e9alis\u00e9 ne pr\u00e9dit pas le CBOT -> ceci est un WARNING d'anticipation, jamais un pr\u00e9dicteur de timing ni un veto.",
       "note": "Forecast dat\u00e9 \u00e0 l'\u00e9mission, anti-leakage, append-only. R\u00e9visions = \u0394 vs \u00e9mission pr\u00e9c\u00e9dente (archive multi-lead via historical-forecast = best-effort, souvent DATA_BLOCKED par timeout).",
       "status": "RESEARCH_ONLY_NOT_TRADING"
     }
@@ -1672,31 +1647,31 @@
   "intraday_align": {
     "version": "V128-INTRADAY-PROBE",
     "verdict": "WATCHLIST",
-    "intraday_window_bars": 380,
+    "intraday_window_bars": 387,
     "align_gap_stats": {
       "verdict": "ALIGNMENT_GAP_MEASURED",
-      "n_days": 21,
+      "n_days": 22,
       "settle_hour_utc": 16,
-      "mean_rel_gap": -0.0017,
-      "mean_abs_rel_gap": 0.00422,
-      "std_rel_gap": 0.00523,
-      "approx_eur_t_noise_at_200": 0.844
+      "mean_rel_gap": -0.00139,
+      "mean_abs_rel_gap": 0.00426,
+      "std_rel_gap": 0.0053,
+      "approx_eur_t_noise_at_200": 0.852
     },
-    "n_days_with_move": 20,
-    "mean_abs_settle_close_move_cents": 3.25,
-    "journal_days_total": 151,
+    "n_days_with_move": 21,
+    "mean_abs_settle_close_move_cents": 3.14,
+    "journal_days_total": 152,
     "journal_appended_today": 1,
     "historical_status": "DATA_BLOCKED_PAID",
-    "interpretation": "Fen\u00eatre intraday gratuite : 380 barres, 20 jours. Move moyen settlement-EU\u2192close-US \u2248 3.25 cents/boisseau (borne du bruit de d\u00e9synchro int\u00e9gr\u00e9 au basis quotidien). L'historique intraday complet \u00e9tant payant, le backtest align\u00e9 sur les 42 trades reste DATA_BLOCKED -> WATCHLIST : on accumule le move en forward (journal append-only) pour trancher plus tard si l'alignement r\u00e9duit assez le bruit pour valoir l'effort.",
+    "interpretation": "Fen\u00eatre intraday gratuite : 387 barres, 21 jours. Move moyen settlement-EU\u2192close-US \u2248 3.14 cents/boisseau (borne du bruit de d\u00e9synchro int\u00e9gr\u00e9 au basis quotidien). L'historique intraday complet \u00e9tant payant, le backtest align\u00e9 sur les 42 trades reste DATA_BLOCKED -> WATCHLIST : on accumule le move en forward (journal append-only) pour trancher plus tard si l'alignement r\u00e9duit assez le bruit pour valoir l'effort.",
     "note": "R\u00e9utilise V60-intraday. Probe + accumulation forward. Voir le plan de sourcing V134.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
   "consistency": {
     "version": "V122-CONSISTENCY",
-    "as_of": "2026-12-15",
+    "as_of": "2026-12-16",
     "reference_date": "2026-12-15",
     "reference_signal_tier": "NO_SIGNAL",
-    "reference_record_status": "PROVISIONAL",
+    "reference_record_status": "FINAL",
     "layers_checked": [
       {
         "layer": "v101",
@@ -1710,7 +1685,7 @@
       },
       {
         "layer": "daily_latest",
-        "as_of": "2026-12-14",
+        "as_of": "2026-12-15",
         "signal_tier": "NO_SIGNAL"
       }
     ],
@@ -1726,24 +1701,18 @@
         "layer": "v99",
         "as_of": "2026-06-01",
         "signal_tier": "SHORT_PREMIUM_EXTREME"
-      },
-      {
-        "layer": "daily_latest",
-        "as_of": "2026-12-14",
-        "signal_tier": "NO_SIGNAL"
       }
     ],
     "consistent": true,
     "verdict": "LIVE_SIGNAL_CONSISTENT",
     "n_revisions_logged": 22,
-    "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-15, NO_SIGNAL, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
+    "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-15, NO_SIGNAL, FINAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
     "note": "R\u00e9vision audit\u00e9e du jour courant uniquement (PROVISIONAL) ; pass\u00e9 FINAL immuable. CONTEXTE de coh\u00e9rence, jamais un veto.",
     "status": "RESEARCH_ONLY_NOT_TRADING",
     "revision": {
-      "status": "NO_CHANGE",
+      "status": "REFUSED_FINAL",
       "price_date": "2026-12-15",
-      "record_status": "PROVISIONAL",
-      "signal_tier": "NO_SIGNAL"
+      "note": "Date settl\u00e9e (pass\u00e9e) immuable : on ne r\u00e9\u00e9crit jamais le pass\u00e9 (anti look-ahead)."
     }
   },
   "active_monitoring_v2": {
@@ -1756,8 +1725,8 @@
     "gate_days": 5,
     "layers": {
       "cbot": {
-        "as_of": "2026-12-15",
-        "lag_days": 0,
+        "as_of": "2026-12-16",
+        "lag_days": -1,
         "fresh": true,
         "action": "ACTIVE"
       },
@@ -1821,8 +1790,8 @@
         "fresh": true
       },
       "WEATHER_WARNING_US": {
-        "value": "LOW",
-        "fresh": true
+        "value": "UNKNOWN",
+        "fresh": false
       },
       "WEATHER_WARNING_EU": {
         "value": "LOW",
@@ -1844,17 +1813,17 @@
       "estimated_days_to_z05": null,
       "note": "horizon primaire = saisonnier V27 ; demi-vie par tier V130 (l'extr\u00eame r\u00e9verse plus vite) ; estimation cal\u00e9e V138 jusqu'\u00e0 z\u21920.5 (l'analytique AR(1) pur sous-pr\u00e9dit)"
     },
-    "explanation": "Prime NO_SIGNAL (basis 98.06 \u20ac/t, z 0.911, official_rolling). Contexte : ADVERSE UNKNOWN, CBOT_SUPPORT LOW, PHYSICAL_TENSION UNKNOWN (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU LOW. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **UNKNOWN** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
+    "explanation": "Prime NO_SIGNAL (basis 98.06 \u20ac/t, z 0.911, official_rolling). Contexte : ADVERSE UNKNOWN, CBOT_SUPPORT LOW, PHYSICAL_TENSION UNKNOWN (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US UNKNOWN/EU LOW. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **UNKNOWN** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
     "warnings": [],
-    "n_fresh_diagnostics": 6,
-    "n_stale_or_unknown": 2,
+    "n_fresh_diagnostics": 5,
+    "n_stale_or_unknown": 3,
     "research_only": true,
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
   "revision_tape": {
     "version": "FORECAST-REVISION-TAPE",
     "verdict": "REVISION_TAPE_READY",
-    "n_revisions": 202,
+    "n_revisions": 203,
     "by_region_last": {
       "us": {
         "issue_date": "2026-12-15",
@@ -1862,12 +1831,12 @@
         "d_score": 0.0
       },
       "eu": {
-        "issue_date": "2026-12-15",
+        "issue_date": "2026-12-16",
         "d_heat32": 0.0,
         "d_score": 0.0
       }
     },
-    "interpretation": "202 r\u00e9visions inter-\u00e9missions journalis\u00e9es. La r\u00e9vision (\u0394 jours>32\u00b0C, \u0394score) est le signal candidat LEADING (vs le niveau r\u00e9alis\u00e9, price-in selon V45). Relation r\u00e9vision\u2192CBOT \u00e0 tester quand la tape sera assez longue (forward). Backfill historique = Previous-Runs API.",
+    "interpretation": "203 r\u00e9visions inter-\u00e9missions journalis\u00e9es. La r\u00e9vision (\u0394 jours>32\u00b0C, \u0394score) est le signal candidat LEADING (vs le niveau r\u00e9alis\u00e9, price-in selon V45). Relation r\u00e9vision\u2192CBOT \u00e0 tester quand la tape sera assez longue (forward). Backfill historique = Previous-Runs API.",
     "note": "Construit depuis le journal d'\u00e9missions V127 (append-only). Anti-leakage par construction.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
@@ -1875,17 +1844,11 @@
     "version": "V140-WEATHER-ENGINE",
     "verdict": "WEATHER_ENGINE_READY",
     "us": {
-      "available": true,
-      "issue_date": "2026-12-15",
-      "stress_tier": "LOW",
-      "heat_days_gt32": 0,
-      "heat_days_gt35": 0,
-      "dry_deficit": 0,
-      "revision_d_score": 0
+      "available": false
     },
     "eu": {
       "available": true,
-      "issue_date": "2026-12-15",
+      "issue_date": "2026-12-16",
       "stress_tier": "LOW",
       "heat_days_gt32": 0,
       "heat_days_gt35": 0,
@@ -1893,18 +1856,13 @@
       "revision_d_score": 0
     },
     "channel_warnings": {
-      "CBOT_SUPPORT_via_US_weather": {
-        "level": "LOW",
-        "revision_worsening": false,
-        "reading": "pas de stress US pr\u00e9vu marqu\u00e9"
-      },
       "PHYSICAL_TENSION_via_EU_weather": {
         "level": "LOW",
         "revision_worsening": false,
         "reading": "pas de stress EU pr\u00e9vu marqu\u00e9"
       }
     },
-    "interpretation": "M\u00e9t\u00e9o pr\u00e9vue mapp\u00e9e aux canaux : US LOW -> CBOT_SUPPORT, EU LOW -> PHYSICAL_TENSION/ADVERSE. Le signal LEADING est la R\u00c9VISION (\u0394score), pas le niveau r\u00e9alis\u00e9 (V45). Contexte, jamais un veto.",
+    "interpretation": "M\u00e9t\u00e9o pr\u00e9vue mapp\u00e9e aux canaux : US None -> CBOT_SUPPORT, EU LOW -> PHYSICAL_TENSION/ADVERSE. Le signal LEADING est la R\u00c9VISION (\u0394score), pas le niveau r\u00e9alis\u00e9 (V45). Contexte, jamais un veto.",
     "note": "Consolide V127 (extr\u00eames pr\u00e9vus) + C4 (r\u00e9visions). Si pas de pr\u00e9vision -> NO_WEATHER_DATA.",
     "status": "RESEARCH_ONLY_NOT_TRADING"
   },
@@ -1970,8 +1928,8 @@
         "fresh": true
       },
       "WEATHER_WARNING_US": {
-        "value": "LOW",
-        "fresh": true
+        "value": "UNKNOWN",
+        "fresh": false
       },
       "WEATHER_WARNING_EU": {
         "value": "LOW",
@@ -1993,8 +1951,7 @@
       "stale_authoritative_layers": [],
       "stale_reporting_only_layers": [
         "v101",
-        "v99",
-        "daily_latest"
+        "v99"
       ]
     },
     "freshness": {
@@ -2029,8 +1986,8 @@
       "farmer_backtest.py",
       "asymmetric_module.py"
     ],
-    "explanation": "Prime NO_SIGNAL (basis 98.06 \u20ac/t, z 0.911, official_rolling). Contexte : ADVERSE UNKNOWN, CBOT_SUPPORT LOW, PHYSICAL_TENSION UNKNOWN (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU LOW. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **UNKNOWN** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
-    "generated_at": "2026-12-15 14:17:00 UTC",
+    "explanation": "Prime NO_SIGNAL (basis 98.06 \u20ac/t, z 0.911, official_rolling). Contexte : ADVERSE UNKNOWN, CBOT_SUPPORT LOW, PHYSICAL_TENSION UNKNOWN (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US UNKNOWN/EU LOW. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **UNKNOWN** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
+    "generated_at": "2026-12-16 01:29:09 UTC",
     "status": "RESEARCH_ONLY_NOT_TRADING",
     "scope_clean": true
   },
@@ -2065,7 +2022,7 @@
   "monthly_report": {
     "version": "V133-MONTHLY-V2",
     "verdict": "MONTHLY_REPORT_V2_BUILT",
-    "generated_at": "2026-12-15 14:17:00 UTC",
+    "generated_at": "2026-12-16 01:29:09 UTC",
     "n_official_days": 143,
     "first_date": "2026-05-29",
     "last_date": "2026-12-15",
@@ -2164,7 +2121,7 @@
     "active_signal_status": "ACTIVE_EARLY",
     "active_signal_mfe": 0.0,
     "active_signal_mae": 3.31,
-    "weather_us_tier": "LOW",
+    "weather_us_tier": null,
     "matif_ratio_last": 0.9024,
     "curve_trend": "NARROWING",
     "curve_tension_tier": "MEDIUM",
@@ -2175,8 +2132,8 @@
   },
   "weather_previous_runs": {
     "verdict": "REVISIONS_COLLECTED",
-    "n_rows_fetched": 2992,
-    "n_rows_archive": 76160,
+    "n_rows_fetched": 704,
+    "n_rows_archive": 76224,
     "n_zones": 17,
     "leads": [
       0,
@@ -2188,15 +2145,15 @@
       6,
       7
     ],
-    "collected_at": "2026-12-15 14:18:03 UTC",
-    "n_errors": 0
+    "collected_at": "2026-12-16 01:36:51 UTC",
+    "n_errors": 13
   },
   "ecb_fx": {
     "verdict": "ECB_FX_COLLECTED",
-    "n_days": 146,
+    "n_days": 147,
     "first": "2026-05-25",
-    "last": "2026-12-14",
-    "collected_at": "2026-12-15 14:18:05 UTC"
+    "last": "2026-12-15",
+    "collected_at": "2026-12-16 01:36:53 UTC"
   },
   "fx_bce_audit": {
     "audit": "fx_bce",
@@ -2218,7 +2175,7 @@
     ],
     "first": "2015-01",
     "last": "2026-09",
-    "collected_at": "2026-12-15 14:18:06 UTC"
+    "collected_at": "2026-12-16 01:36:54 UTC"
   },
   "proxy_forward_quote": {
     "verdict": "WAITING_DATA",
@@ -2266,7 +2223,7 @@
   "data_gated_reruns": {
     "V166_OFFICIAL": "ACCUMULATING 143/150",
     "V168_MATIF": "ACCUMULATING 142/150",
-    "V155_SUMMER": "TRIGGERED 280/150"
+    "V155_SUMMER": "TRIGGERED 281/150"
   },
   "official_validation_v178": {
     "verdict": "PROXY_RESEARCH_ONLY",
@@ -2324,8 +2281,8 @@
         "note": "WARN tant que le run quotidien V133 n'a pas tourn\u00e9 apr\u00e8s la mise en place V152"
       },
       "latest_embeds_same_head": {
-        "verdict": "WARN",
-        "latest_premium_head_as_of": "2026-12-14",
+        "verdict": "PASS",
+        "latest_premium_head_as_of": "2026-12-15",
         "head_as_of": "2026-12-15"
       }
     },

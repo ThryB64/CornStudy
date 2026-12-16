@@ -1,5 +1,5 @@
 # 📊 Dashboard indicateur premium v5 — 2026-12-15
-_Généré 2026-12-15 14:18:09 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-16 01:36:57 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **NO_SIGNAL** · basis 98.06 €/t · z 0.911 (official_rolling)
@@ -12,15 +12,15 @@ _Généré 2026-12-15 14:18:09 UTC · RESEARCH_ONLY_NOT_TRADING_
 - Compression réalisée **-0.69 €/t** · MFE 0.0 · MAE 3.31 · distance z→0.5 : 0.582
 
 ## Contexte marché
-- Courbe EMA : NARROWING (spread front-next 3.25 €/t, BACKWARDATION)
+- Courbe EMA : NARROWING (spread front-next 2.5 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.902 · substitution DATA_BLOCKED
 - CBOT_SUPPORT LOW · ADVERSE_RISK UNKNOWN (stale) · PHYSICAL_TENSION UNKNOWN (stale)
-- Météo US LOW · Météo EU LOW
+- Météo US UNKNOWN (stale) · Météo EU LOW
 
 ## Officiel / proxy & jalons
 - Jours officiels **143** · prochain jalon **180** (bilan forward) · z rolling officiel True
 - Validation V178 (40 j) : **PROXY_RESEARCH_ONLY** · paires proxy↔officiel 61
-- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'ACCUMULATING 143/150', 'V168_MATIF': 'ACCUMULATING 142/150', 'V155_SUMMER': 'TRIGGERED 280/150'}
+- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'ACCUMULATING 143/150', 'V168_MATIF': 'ACCUMULATING 142/150', 'V155_SUMMER': 'TRIGGERED 281/150'}
 
 ## Santé du système
 - Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True

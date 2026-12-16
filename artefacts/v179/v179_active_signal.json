@@ -29,7 +29,7 @@
     "objective": "z->0.5",
     "signal_quality": "BASELINE_SIGNAL",
     "composite_score": null,
-    "weather_us": "LOW",
+    "weather_us": "UNKNOWN",
     "weather_eu": "LOW",
     "physical_tension": "MEDIUM",
     "curve_trend": "NARROWING",

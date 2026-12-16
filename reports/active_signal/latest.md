@@ -13,7 +13,7 @@ _Généré au 2026-12-16 · RESEARCH_ONLY_NOT_TRADING_
 - nature : **PRIME_EXCESSIVE** · cycle : **ACTIVE_EARLY**
 - objectif : z->0.5 · qualité : BASELINE_SIGNAL · composite : None
 - courbe : NARROWING · tension physique : MEDIUM · CBOT support : LOW · ADVERSE : MEDIUM
-- météo US : LOW · météo EU : LOW
+- météo US : UNKNOWN · météo EU : LOW
 
 ## Jour par jour (sessions officielles)
 | date | session | basis | z | tier | cbot_eur_t | curve_spread | curve_shape | matif_wheat_corn |

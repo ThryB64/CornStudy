@@ -1,5 +1,5 @@
 # Cycle de vie du signal actif — 2026-12-16
-_Généré 2026-12-16 08:45:29 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-16 16:14:19 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 - **État** : PRIME_EXCESSIVE (nature PRIME_EXCESSIVE, cycle ACTIVE_EARLY)
 - **Âge** : 0 j · santé ACTIVE_EARLY

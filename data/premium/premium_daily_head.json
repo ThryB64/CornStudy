@@ -2,16 +2,16 @@
   "version": "PREMIUM-HEAD",
   "verdict": "PREMIUM_HEAD_BUILT",
   "scope": "PREMIUM_ONLY",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "PREMIUM_STATE": "SHORT_PREMIUM_MODERATE",
-  "basis_z": 1.074,
-  "basis_eur_t": 99.89,
+  "basis_z": 1.083,
+  "basis_eur_t": 100.04,
   "official_proxy_status": "official_rolling",
   "PRIME_NATURE": "PRIME_EXCESSIVE",
   "LIFECYCLE_STATE": "ACTIVE_EARLY",
   "HEADLINE_STATE": "PRIME_EXCESSIVE",
   "SIGNAL_QUALITY": "BASELINE_SIGNAL",
-  "COMPOSITE_SCORE": 0,
+  "COMPOSITE_SCORE": 1,
   "WATCH_STATE": null,
   "TARGET_RECOMMENDATION": "z->0.5",
   "HORIZON_ESTIMATE": {
@@ -42,8 +42,8 @@
       "fresh": true
     },
     "WEATHER_WARNING_EU": {
-      "value": "UNKNOWN",
-      "fresh": false
+      "value": "LOW",
+      "fresh": true
     },
     "ACTIVE_SIGNAL_HEALTH": {
       "value": "ACTIVE_EARLY",
@@ -57,7 +57,7 @@
   "warnings": [],
   "consistency": {
     "verdict": "LIVE_SIGNAL_CONSISTENT",
-    "reference_date": "2026-12-16",
+    "reference_date": "2026-12-17",
     "stale_authoritative_layers": [],
     "stale_reporting_only_layers": [
       "v101",
@@ -66,18 +66,18 @@
   },
   "freshness": {
     "verdict": "CONTEXT_COHERENT",
-    "context_lag_days": 2,
+    "context_lag_days": 3,
     "disabled": []
   },
   "session_truth": {
-    "n_days": 144,
+    "n_days": 145,
     "n_final_days": 92,
-    "last_date": "2026-12-16",
+    "last_date": "2026-12-17",
     "last_final_date": "2026-12-11",
     "last_record_status": "PROVISIONAL",
     "last_day_provisional": true,
     "session_status_counts": {
-      "PROVISIONAL": 139,
+      "PROVISIONAL": 140,
       "REVISED": 87,
       "FINAL": 5
     }
@@ -96,8 +96,8 @@
     "farmer_backtest.py",
     "asymmetric_module.py"
   ],
-  "explanation": "Prime SHORT_PREMIUM_MODERATE (basis 99.89 \u20ac/t, z 1.074, official_rolling). Contexte : ADVERSE MEDIUM, CBOT_SUPPORT LOW, PHYSICAL_TENSION MEDIUM (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU UNKNOWN. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **z->0.5** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
-  "generated_at": "2026-12-17 00:32:57 UTC",
+  "explanation": "Prime SHORT_PREMIUM_MODERATE (basis 100.04 \u20ac/t, z 1.083, official_rolling). Contexte : ADVERSE MEDIUM, CBOT_SUPPORT LOW, PHYSICAL_TENSION MEDIUM (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU LOW. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **z->0.5** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
+  "generated_at": "2026-12-17 11:51:41 UTC",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "scope_clean": true
 }

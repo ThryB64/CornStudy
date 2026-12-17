@@ -1,9 +1,9 @@
 {
   "version": "V122-CONSISTENCY",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "reference_date": "2026-12-16",
   "reference_signal_tier": "SHORT_PREMIUM_MODERATE",
-  "reference_record_status": "PROVISIONAL",
+  "reference_record_status": "FINAL",
   "layers_checked": [
     {
       "layer": "v101",
@@ -38,35 +38,11 @@
   "consistent": true,
   "verdict": "LIVE_SIGNAL_CONSISTENT",
   "n_revisions_logged": 23,
-  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-16, SHORT_PREMIUM_MODERATE, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
+  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-16, SHORT_PREMIUM_MODERATE, FINAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
   "note": "R\u00e9vision audit\u00e9e du jour courant uniquement (PROVISIONAL) ; pass\u00e9 FINAL immuable. CONTEXTE de coh\u00e9rence, jamais un veto.",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "revision": {
-    "status": "CHANGES_DETECTED_APPEND_ONLY",
-    "price_date": "2026-12-16",
-    "changes": {
-      "cbot_cents_bu": {
-        "old": 441.5,
-        "new": 441.25
-      },
-      "eurusd": {
-        "old": 1.0722,
-        "new": 1.0694
-      },
-      "cbot_eur_t": {
-        "old": 162.11,
-        "new": 162.44
-      },
-      "basis_official_eur_t": {
-        "old": 99.89,
-        "new": 99.56
-      },
-      "basis_z_used": {
-        "old": 1.074,
-        "new": 1.039
-      }
-    },
-    "new_signal_tier": "SHORT_PREMIUM_MODERATE",
-    "note": "journal NON modifi\u00e9 (V27 seul writer, append-only V150)"
+    "status": "SKIP",
+    "reason": "SKIP_OFFLINE"
   }
 }

@@ -1,8 +1,8 @@
 # 📊 Dashboard indicateur premium v4 — 2026-12-17
-_Généré 2026-12-17 11:51:20 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-17 22:22:25 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
-- **SHORT_PREMIUM_MODERATE** · basis 100.04 €/t · z 1.083 (official_rolling)
+- **SHORT_PREMIUM_MODERATE** · basis 100.0 €/t · z 1.074 (official_rolling)
 - État : **PRIME_EXCESSIVE** (nature PRIME_EXCESSIVE, cycle ACTIVE_EARLY)
 - Objectif : **z->0.5** · horizon ~47 j
 - Qualité : **BASELINE_SIGNAL**

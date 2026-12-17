@@ -4,18 +4,18 @@
   "entry_date": "2026-12-16",
   "current_date": "2026-12-17",
   "days_since_entry": 1,
-  "n_official_days_in_episode": 2,
+  "n_official_days_in_episode": 3,
   "entry_tier": "SHORT_PREMIUM_MODERATE",
   "current_tier": "SHORT_PREMIUM_MODERATE",
   "entry_z": 1.074,
-  "current_z": 1.083,
+  "current_z": 1.074,
   "entry_basis_eur_t": 99.89,
-  "current_basis_eur_t": 100.04,
-  "compression_realized_eur_t": -0.15,
+  "current_basis_eur_t": 100.0,
+  "compression_realized_eur_t": -0.11,
   "mfe_eur_t": 0.0,
   "mae_eur_t": 0.15,
-  "distance_to_z05": 0.583,
-  "distance_to_z0": 1.083,
+  "distance_to_z05": 0.574,
+  "distance_to_z0": 1.074,
   "median_horizon_days": 47,
   "status": "ACTIVE_EARLY",
   "thresholds": {
@@ -25,7 +25,7 @@
     "delayed_ge": 30,
     "mfe_adverse_lt": 5.0
   },
-  "interpretation": "Signal actif 1 j (2 jours officiels). Compression -0.15 \u20ac/t, MFE 0.0, MAE 0.15, z 1.074\u21921.083. Statut **ACTIVE_EARLY** (horizon m\u00e9dian saisonnier 47 j). Trop t\u00f4t (<10 j) pour juger.",
+  "interpretation": "Signal actif 1 j (3 jours officiels). Compression -0.11 \u20ac/t, MFE 0.0, MAE 0.15, z 1.074\u21921.074. Statut **ACTIVE_EARLY** (horizon m\u00e9dian saisonnier 47 j). Trop t\u00f4t (<10 j) pour juger.",
   "note": "R\u00e9utilise l'isolement d'\u00e9pisode V102. Paliers calibr\u00e9s sur V82/V120, pas sur le PnL. Descriptif, jamais un veto. Se densifie avec le forward.",
   "status_research": "RESEARCH_ONLY_NOT_TRADING"
 }

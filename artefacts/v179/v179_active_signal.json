@@ -1,7 +1,7 @@
 {
   "version": "V179-ACTIVE-SIGNAL-REPORT",
   "verdict": "REPORT_BUILT",
-  "signal_status": "HEALTHY",
+  "signal_status": "ACTIVE_EARLY",
   "core": {
     "entry_date": "2026-12-16",
     "current_date": "2026-12-18",
@@ -9,28 +9,28 @@
     "entry_tier": "SHORT_PREMIUM_MODERATE",
     "current_tier": "SHORT_PREMIUM_MODERATE",
     "entry_z": 1.074,
-    "current_z": 1.027,
+    "current_z": 1.377,
     "entry_basis_eur_t": 99.89,
-    "current_basis_eur_t": 99.54,
-    "compression_realized_eur_t": 0.35,
+    "current_basis_eur_t": 103.44,
+    "compression_realized_eur_t": -3.55,
     "mfe_eur_t": 0.35,
-    "mae_eur_t": 0.15,
-    "distance_to_z05": 0.527,
-    "distance_to_z0": 1.027,
+    "mae_eur_t": 3.55,
+    "distance_to_z05": 0.877,
+    "distance_to_z0": 1.377,
     "median_horizon_days": 47
   },
   "state_machine": {
     "prime_nature": "PRIME_EXCESSIVE",
-    "lifecycle_state": "COMPRESSION_HEALTHY",
+    "lifecycle_state": "ACTIVE_EARLY",
     "signal_tier": "SHORT_PREMIUM_MODERATE",
-    "basis_z": 1.027
+    "basis_z": 1.377
   },
   "context": {
     "objective": "z->0.5",
-    "signal_quality": "BASELINE_SIGNAL",
+    "signal_quality": "CONFIRMED_SIGNAL",
     "composite_score": null,
     "weather_us": "UNKNOWN",
-    "weather_eu": "LOW",
+    "weather_eu": "UNKNOWN",
     "physical_tension": "MEDIUM",
     "curve_trend": "NARROWING",
     "cbot_support": "LOW",
@@ -61,12 +61,12 @@
     },
     {
       "date": "2026-12-18",
-      "basis": 99.54,
-      "z": 1.027,
+      "basis": 103.44,
+      "z": 1.377,
       "tier": "SHORT_PREMIUM_MODERATE",
-      "cbot_eur_t": 162.46,
-      "session": "PROVISIONAL",
-      "curve_spread": 2.25,
+      "cbot_eur_t": 163.06,
+      "session": "REVISED",
+      "curve_spread": 2.5,
       "curve_shape": "BACKWARDATION",
       "matif_wheat_corn": 0.8855
     }

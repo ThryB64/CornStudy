@@ -1,21 +1,21 @@
 # 📊 Dashboard indicateur premium v5 — 2026-12-18
-_Généré 2026-12-18 11:33:23 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-18 22:18:00 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
-- **SHORT_PREMIUM_MODERATE** · basis 99.54 €/t · z 1.027 (official_rolling)
-- Baseline vs confirmé : **BASELINE z>1 ACTIVE · non confirmé (<1.2)** · qualité **BASELINE_SIGNAL** · score composite **1/5** (V176, qualifie sans remplacer la baseline)
-- Machine d'état : **COMPRESSION_HEALTHY** · nature **PRIME_EXCESSIVE** · cycle **COMPRESSION_HEALTHY**
+- **SHORT_PREMIUM_MODERATE** · basis 103.44 €/t · z 1.377 (official_rolling)
+- Baseline vs confirmé : **BASELINE z>1 ACTIVE · CONFIRMÉ z≥1.2** · qualité **CONFIRMED_SIGNAL** · score composite **2/5** (V176, qualifie sans remplacer la baseline)
+- Machine d'état : **PRIME_EXCESSIVE** · nature **PRIME_EXCESSIVE** · cycle **ACTIVE_EARLY**
 - Objectif **z->0.5** · horizon ~47 j
 
 ## Signal actif (V124/V179)
-- Entrée 2026-12-16 (z 1.074) · 2 j · statut **HEALTHY**
-- Compression réalisée **0.35 €/t** · MFE 0.35 · MAE 0.15 · distance z→0.5 : 0.527
+- Entrée 2026-12-16 (z 1.074) · 2 j · statut **ACTIVE_EARLY**
+- Compression réalisée **-3.55 €/t** · MFE 0.35 · MAE 3.55 · distance z→0.5 : 0.877
 
 ## Contexte marché
-- Courbe EMA : NARROWING (spread front-next 2.25 €/t, BACKWARDATION)
+- Courbe EMA : NARROWING (spread front-next 2.5 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.885 · substitution DATA_BLOCKED
 - CBOT_SUPPORT LOW · ADVERSE_RISK MEDIUM · PHYSICAL_TENSION MEDIUM
-- Météo US UNKNOWN (stale) · Météo EU LOW
+- Météo US UNKNOWN (stale) · Météo EU UNKNOWN (stale)
 
 ## Officiel / proxy & jalons
 - Jours officiels **146** · prochain jalon **180** (bilan forward) · z rolling officiel True

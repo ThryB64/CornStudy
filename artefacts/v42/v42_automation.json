@@ -1,21 +1,21 @@
 {
   "version": "V42-OFFICIAL-AUTOMATION",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "session_today": "TRADING_SESSION",
   "collect_expected_today": true,
   "monitoring_status": "TRADING_DAY_COLLECT_EXPECTED",
   "market_sessions": {
-    "n_days": 231,
-    "trading_days": 165,
-    "no_session_days": 66,
-    "last_date": "2026-12-18"
+    "n_days": 234,
+    "trading_days": 166,
+    "no_session_days": 68,
+    "last_date": "2026-12-21"
   },
   "public_backfill_coverage": {
     "version": "V42-PUBLIC-BACKFILL",
-    "n_days": 146,
+    "n_days": 147,
     "date_range": [
       "2026-05-29",
-      "2026-12-18"
+      "2026-12-21"
     ],
     "n_contracts_seen": 13,
     "contracts_seen": [
@@ -44,7 +44,7 @@
   },
   "proxy_vs_official": {
     "version": "V42-PROXY-VS-OFFICIAL",
-    "n_official_days": 235,
+    "n_official_days": 236,
     "signal_agreement_rate": null,
     "milestones": {
       "first": 10,

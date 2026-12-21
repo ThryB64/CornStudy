@@ -230,3 +230,6 @@ date,weekday,session,trading_session
 2026-12-16,Wednesday,TRADING_SESSION,True
 2026-12-17,Thursday,TRADING_SESSION,True
 2026-12-18,Friday,TRADING_SESSION,True
+2026-12-19,Saturday,NO_SESSION_WEEKEND,False
+2026-12-20,Sunday,NO_SESSION_WEEKEND,False
+2026-12-21,Monday,TRADING_SESSION,True

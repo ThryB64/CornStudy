@@ -1,5 +1,5 @@
 # 📊 Dashboard indicateur premium v5 — 2026-12-22
-_Généré 2026-12-22 12:55:32 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-22 23:28:52 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **SHORT_PREMIUM_STRONG** · basis 106.16 €/t · z 1.609 (official_rolling)
@@ -12,10 +12,10 @@ _Généré 2026-12-22 12:55:32 UTC · RESEARCH_ONLY_NOT_TRADING_
 - Compression réalisée **-6.27 €/t** · MFE 0.35 · MAE 6.27 · distance z→0.5 : 1.109
 
 ## Contexte marché
-- Courbe EMA : NARROWING (spread front-next 2.0 €/t, BACKWARDATION)
+- Courbe EMA : NARROWING (spread front-next 2.25 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.876 · substitution DATA_BLOCKED
 - CBOT_SUPPORT LOW · ADVERSE_RISK LOW · PHYSICAL_TENSION MEDIUM
-- Météo US LOW · Météo EU LOW
+- Météo US UNKNOWN (stale) · Météo EU UNKNOWN (stale)
 
 ## Officiel / proxy & jalons
 - Jours officiels **148** · prochain jalon **180** (bilan forward) · z rolling officiel True

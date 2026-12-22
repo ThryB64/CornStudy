@@ -1,18 +1,18 @@
 # Signal actif — rapport V179
 
-_Généré au 2026-12-21 · RESEARCH_ONLY_NOT_TRADING_
+_Généré au 2026-12-22 · RESEARCH_ONLY_NOT_TRADING_
 
-**Statut : ACTIVE_EARLY** · entrée 2026-12-16 (SHORT_PREMIUM_MODERATE, z 1.074) · 5 j
+**Statut : ACTIVE_EARLY** · entrée 2026-12-16 (SHORT_PREMIUM_MODERATE, z 1.074) · 6 j
 
 ## Trajectoire
-- basis 99.89 → 101.04 €/t (compression réalisée **-1.15 €/t**)
-- z 1.074 → 1.151 · distance z→0.5 : **0.651** · z→0 : 1.151
-- MFE 0.35 €/t · MAE 3.55 €/t · horizon médian 47 j
+- basis 99.89 → 106.16 €/t (compression réalisée **-6.27 €/t**)
+- z 1.074 → 1.609 · distance z→0.5 : **1.109** · z→0 : 1.609
+- MFE 0.35 €/t · MAE 6.27 €/t · horizon médian 47 j
 
 ## Machine d'état & contexte
 - nature : **PRIME_EXCESSIVE** · cycle : **ACTIVE_EARLY**
-- objectif : z->0.5 · qualité : BASELINE_SIGNAL · composite : None
-- courbe : NARROWING · tension physique : MEDIUM · CBOT support : LOW · ADVERSE : MEDIUM
+- objectif : z->0.5 · qualité : STRONG_SIGNAL · composite : None
+- courbe : NARROWING · tension physique : MEDIUM · CBOT support : LOW · ADVERSE : LOW
 - météo US : LOW · météo EU : LOW
 
 ## Jour par jour (sessions officielles)
@@ -22,3 +22,4 @@ _Généré au 2026-12-21 · RESEARCH_ONLY_NOT_TRADING_
 | 2026-12-17 | REVISED | 100.00 | 1.07 | SHORT_PREMIUM_MODERATE | 162.00 | 2.25 | BACKWARDATION | 0.89 |
 | 2026-12-18 | REVISED | 103.44 | 1.38 | SHORT_PREMIUM_MODERATE | 163.06 | 2.50 | BACKWARDATION | 0.89 |
 | 2026-12-21 | PROVISIONAL | 101.04 | 1.15 | SHORT_PREMIUM_MODERATE | 165.46 | 2.00 | BACKWARDATION | 0.88 |
+| 2026-12-22 | PROVISIONAL | 106.16 | 1.61 | SHORT_PREMIUM_STRONG | 164.09 | 2.00 | BACKWARDATION | 0.88 |

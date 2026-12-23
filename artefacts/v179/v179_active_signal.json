@@ -26,14 +26,14 @@
     "basis_z": 1.511
   },
   "context": {
-    "objective": "z->0.5",
+    "objective": "z->0",
     "signal_quality": "STRONG_SIGNAL",
     "composite_score": null,
     "weather_us": "LOW",
-    "weather_eu": "LOW",
+    "weather_eu": "UNKNOWN",
     "physical_tension": "MEDIUM",
     "curve_trend": "NARROWING",
-    "cbot_support": "LOW",
+    "cbot_support": "MEDIUM",
     "adverse_risk": "LOW"
   },
   "daily_table": [
@@ -99,7 +99,7 @@
       "tier": "SHORT_PREMIUM_STRONG",
       "cbot_eur_t": 163.79,
       "session": "PROVISIONAL",
-      "curve_spread": 2.25,
+      "curve_spread": 3.5,
       "curve_shape": "BACKWARDATION",
       "matif_wheat_corn": 0.8708
     }

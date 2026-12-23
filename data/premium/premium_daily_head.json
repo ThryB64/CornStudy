@@ -13,7 +13,7 @@
   "SIGNAL_QUALITY": "STRONG_SIGNAL",
   "COMPOSITE_SCORE": 3,
   "WATCH_STATE": null,
-  "TARGET_RECOMMENDATION": "z->0.5",
+  "TARGET_RECOMMENDATION": "z->0",
   "HORIZON_ESTIMATE": {
     "median_horizon_days_seasonal": 47,
     "half_life_days_for_tier": null,
@@ -26,7 +26,7 @@
       "fresh": true
     },
     "CBOT_SUPPORT": {
-      "value": "LOW",
+      "value": "MEDIUM",
       "fresh": true
     },
     "PHYSICAL_TENSION": {
@@ -42,8 +42,8 @@
       "fresh": true
     },
     "WEATHER_WARNING_EU": {
-      "value": "LOW",
-      "fresh": true
+      "value": "UNKNOWN",
+      "fresh": false
     },
     "ACTIVE_SIGNAL_HEALTH": {
       "value": "ACTIVE_EARLY",
@@ -61,13 +61,12 @@
     "stale_authoritative_layers": [],
     "stale_reporting_only_layers": [
       "v101",
-      "v99",
-      "daily_latest"
+      "v99"
     ]
   },
   "freshness": {
     "verdict": "CONTEXT_COHERENT",
-    "context_lag_days": 7,
+    "context_lag_days": 2,
     "disabled": []
   },
   "session_truth": {
@@ -97,8 +96,8 @@
     "farmer_backtest.py",
     "asymmetric_module.py"
   ],
-  "explanation": "Prime SHORT_PREMIUM_STRONG (basis 105.21 \u20ac/t, z 1.511, official_rolling). Contexte : ADVERSE LOW, CBOT_SUPPORT LOW, PHYSICAL_TENSION MEDIUM (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU LOW. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **z->0.5** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
-  "generated_at": "2026-12-23 12:36:22 UTC",
+  "explanation": "Prime SHORT_PREMIUM_STRONG (basis 105.21 \u20ac/t, z 1.511, official_rolling). Contexte : ADVERSE LOW, CBOT_SUPPORT MEDIUM, PHYSICAL_TENSION MEDIUM (tendance courbe NARROWING), substitution DATA_BLOCKED, m\u00e9t\u00e9o US LOW/EU UNKNOWN. Sant\u00e9 signal ACTIVE_EARLY. Objectif recommand\u00e9 **z->0** (r\u00e8gle fig\u00e9e V56). Horizon ~47 j (demi-vie tier None j). La r\u00e8gle d'entr\u00e9e (short basis-haut) est fig\u00e9e ; les diagnostics modulent l'objectif/horizon, jamais un veto.",
+  "generated_at": "2026-12-23 23:24:16 UTC",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "scope_clean": true
 }

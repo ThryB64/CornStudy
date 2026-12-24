@@ -11,8 +11,8 @@ _Généré au 2026-12-24 · RESEARCH_ONLY_NOT_TRADING_
 
 ## Machine d'état & contexte
 - nature : **PRIME_EXCESSIVE** · cycle : **ACTIVE_EARLY**
-- objectif : z->0 · qualité : STRONG_SIGNAL · composite : None
-- courbe : NARROWING · tension physique : MEDIUM · CBOT support : MEDIUM · ADVERSE : LOW
+- objectif : z->0.5 · qualité : STRONG_SIGNAL · composite : None
+- courbe : NARROWING · tension physique : MEDIUM · CBOT support : LOW · ADVERSE : LOW
 - météo US : UNKNOWN · météo EU : LOW
 
 ## Jour par jour (sessions officielles)
@@ -24,4 +24,4 @@ _Généré au 2026-12-24 · RESEARCH_ONLY_NOT_TRADING_
 | 2026-12-21 | PROVISIONAL | 101.04 | 1.15 | SHORT_PREMIUM_MODERATE | 165.46 | 2.00 | BACKWARDATION | 0.88 |
 | 2026-12-22 | PROVISIONAL | 106.16 | 1.61 | SHORT_PREMIUM_STRONG | 164.09 | 2.25 | BACKWARDATION | 0.88 |
 | 2026-12-23 | PROVISIONAL | 105.21 | 1.51 | SHORT_PREMIUM_STRONG | 163.79 | 3.50 | BACKWARDATION | 0.87 |
-| 2026-12-24 | PROVISIONAL | 105.34 | 1.51 | SHORT_PREMIUM_STRONG | 164.41 | 3.50 | BACKWARDATION | 0.88 |
+| 2026-12-24 | PROVISIONAL | 105.34 | 1.51 | SHORT_PREMIUM_STRONG | 164.41 | 4.00 | BACKWARDATION | 0.88 |

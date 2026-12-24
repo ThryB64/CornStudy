@@ -1,7 +1,7 @@
 {
   "version": "V122-CONSISTENCY",
-  "as_of": "2026-12-23",
-  "reference_date": "2026-12-23",
+  "as_of": "2026-12-24",
+  "reference_date": "2026-12-24",
   "reference_signal_tier": "SHORT_PREMIUM_STRONG",
   "reference_record_status": "PROVISIONAL",
   "layers_checked": [
@@ -18,7 +18,7 @@
     {
       "layer": "daily_latest",
       "as_of": "2026-12-23",
-      "signal_tier": "SHORT_PREMIUM_STRONG"
+      "signal_tier": "SHORT_PREMIUM_MODERATE"
     }
   ],
   "duplicate_dates": [],
@@ -33,44 +33,23 @@
       "layer": "v99",
       "as_of": "2026-06-01",
       "signal_tier": "SHORT_PREMIUM_EXTREME"
+    },
+    {
+      "layer": "daily_latest",
+      "as_of": "2026-12-23",
+      "signal_tier": "SHORT_PREMIUM_MODERATE"
     }
   ],
   "consistent": true,
   "verdict": "LIVE_SIGNAL_CONSISTENT",
   "n_revisions_logged": 25,
-  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-23, SHORT_PREMIUM_STRONG, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
+  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-24, SHORT_PREMIUM_STRONG, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
   "note": "R\u00e9vision audit\u00e9e du jour courant uniquement (PROVISIONAL) ; pass\u00e9 FINAL immuable. CONTEXTE de coh\u00e9rence, jamais un veto.",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "revision": {
-    "status": "CHANGES_DETECTED_APPEND_ONLY",
-    "price_date": "2026-12-23",
-    "changes": {
-      "official_front_settlement": {
-        "old": 269.0,
-        "new": 269.75
-      },
-      "cbot_cents_bu": {
-        "old": 444.25,
-        "new": 447.25
-      },
-      "cbot_eur_t": {
-        "old": 163.79,
-        "new": 164.89
-      },
-      "basis_official_eur_t": {
-        "old": 105.21,
-        "new": 104.86
-      },
-      "basis_z_used": {
-        "old": 1.511,
-        "new": 1.47
-      },
-      "signal_tier": {
-        "old": "SHORT_PREMIUM_STRONG",
-        "new": "SHORT_PREMIUM_MODERATE"
-      }
-    },
-    "new_signal_tier": "SHORT_PREMIUM_MODERATE",
-    "note": "journal NON modifi\u00e9 (V27 seul writer, append-only V150)"
+    "status": "NO_CHANGE",
+    "price_date": "2026-12-24",
+    "record_status": "PROVISIONAL",
+    "signal_tier": "SHORT_PREMIUM_STRONG"
   }
 }

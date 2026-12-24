@@ -1,19 +1,19 @@
 # Signal actif — rapport V179
 
-_Généré au 2026-12-23 · RESEARCH_ONLY_NOT_TRADING_
+_Généré au 2026-12-24 · RESEARCH_ONLY_NOT_TRADING_
 
-**Statut : ACTIVE_EARLY** · entrée 2026-12-16 (SHORT_PREMIUM_MODERATE, z 1.074) · 7 j
+**Statut : ACTIVE_EARLY** · entrée 2026-12-16 (SHORT_PREMIUM_MODERATE, z 1.074) · 8 j
 
 ## Trajectoire
-- basis 99.89 → 105.21 €/t (compression réalisée **-5.32 €/t**)
-- z 1.074 → 1.511 · distance z→0.5 : **1.011** · z→0 : 1.511
+- basis 99.89 → 105.34 €/t (compression réalisée **-5.45 €/t**)
+- z 1.074 → 1.513 · distance z→0.5 : **1.013** · z→0 : 1.513
 - MFE 0.35 €/t · MAE 6.27 €/t · horizon médian 47 j
 
 ## Machine d'état & contexte
 - nature : **PRIME_EXCESSIVE** · cycle : **ACTIVE_EARLY**
 - objectif : z->0 · qualité : STRONG_SIGNAL · composite : None
 - courbe : NARROWING · tension physique : MEDIUM · CBOT support : MEDIUM · ADVERSE : LOW
-- météo US : LOW · météo EU : UNKNOWN
+- météo US : UNKNOWN · météo EU : LOW
 
 ## Jour par jour (sessions officielles)
 | date | session | basis | z | tier | cbot_eur_t | curve_spread | curve_shape | matif_wheat_corn |
@@ -24,3 +24,4 @@ _Généré au 2026-12-23 · RESEARCH_ONLY_NOT_TRADING_
 | 2026-12-21 | PROVISIONAL | 101.04 | 1.15 | SHORT_PREMIUM_MODERATE | 165.46 | 2.00 | BACKWARDATION | 0.88 |
 | 2026-12-22 | PROVISIONAL | 106.16 | 1.61 | SHORT_PREMIUM_STRONG | 164.09 | 2.25 | BACKWARDATION | 0.88 |
 | 2026-12-23 | PROVISIONAL | 105.21 | 1.51 | SHORT_PREMIUM_STRONG | 163.79 | 3.50 | BACKWARDATION | 0.87 |
+| 2026-12-24 | PROVISIONAL | 105.34 | 1.51 | SHORT_PREMIUM_STRONG | 164.41 | 3.50 | BACKWARDATION | 0.88 |

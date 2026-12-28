@@ -1,29 +1,29 @@
 {
   "version": "V179-ACTIVE-SIGNAL-REPORT",
   "verdict": "REPORT_BUILT",
-  "signal_status": "ACTIVE_EARLY",
+  "signal_status": "SLOW",
   "core": {
     "entry_date": "2026-12-16",
-    "current_date": "2026-12-24",
-    "days_since_entry": 8,
+    "current_date": "2026-12-28",
+    "days_since_entry": 12,
     "entry_tier": "SHORT_PREMIUM_MODERATE",
     "current_tier": "SHORT_PREMIUM_STRONG",
     "entry_z": 1.074,
-    "current_z": 1.513,
+    "current_z": 1.603,
     "entry_basis_eur_t": 99.89,
-    "current_basis_eur_t": 105.34,
-    "compression_realized_eur_t": -5.45,
+    "current_basis_eur_t": 106.46,
+    "compression_realized_eur_t": -6.57,
     "mfe_eur_t": 0.35,
-    "mae_eur_t": 6.27,
-    "distance_to_z05": 1.013,
-    "distance_to_z0": 1.513,
+    "mae_eur_t": 6.57,
+    "distance_to_z05": 1.103,
+    "distance_to_z0": 1.603,
     "median_horizon_days": 47
   },
   "state_machine": {
     "prime_nature": "PRIME_EXCESSIVE",
-    "lifecycle_state": "ACTIVE_EARLY",
+    "lifecycle_state": "COMPRESSION_DELAYED",
     "signal_tier": "SHORT_PREMIUM_STRONG",
-    "basis_z": 1.513
+    "basis_z": 1.603
   },
   "context": {
     "objective": "z->0.5",
@@ -113,6 +113,17 @@
       "curve_spread": 4.0,
       "curve_shape": "BACKWARDATION",
       "matif_wheat_corn": 0.8767
+    },
+    {
+      "date": "2026-12-28",
+      "basis": 106.46,
+      "z": 1.603,
+      "tier": "SHORT_PREMIUM_STRONG",
+      "cbot_eur_t": 162.04,
+      "session": "PROVISIONAL",
+      "curve_spread": 4.0,
+      "curve_shape": "BACKWARDATION",
+      "matif_wheat_corn": 0.8808
     }
   ],
   "warnings": [],

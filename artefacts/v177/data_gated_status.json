@@ -1,11 +1,11 @@
 {
   "version": "V177-DATA-GATED-RERUNS",
-  "as_of": "2026-12-24T23:12:20.352752+00:00",
+  "as_of": "2026-12-28T14:44:43.577737+00:00",
   "gates": [
     {
       "rerun": "V166_OFFICIAL",
       "gate": 150,
-      "n": 150,
+      "n": 151,
       "status": "TRIGGERED",
       "protocol": "corr(front_next_spread, basis_z_officiel) >= +0.2, moiti\u00e9s m\u00eames signes \u2014 fig\u00e9 V166 2026-06-11",
       "result": {
@@ -20,13 +20,21 @@
     {
       "rerun": "V168_MATIF",
       "gate": 150,
-      "n": 149,
-      "status": "ACCUMULATING"
+      "n": 150,
+      "status": "TRIGGERED",
+      "protocol": "corr(ratio_z MATIF, basis_z) vs incumbent bl\u00e9 CBOT, marge +0.03 \u2014 fig\u00e9 V168 2026-06-11",
+      "result": {
+        "n": 42,
+        "corr_full": -0.489,
+        "corr_h1": -0.179,
+        "corr_h2": 0.278,
+        "holds": false
+      }
     },
     {
       "rerun": "V155_SUMMER",
       "gate": 150,
-      "n": 289,
+      "n": 293,
       "status": "TRIGGERED",
       "verdict": "SAMPLE_OK_SEE_TESTS",
       "n_joint": null

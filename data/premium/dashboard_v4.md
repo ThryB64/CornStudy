@@ -1,5 +1,5 @@
 # 📊 Dashboard indicateur premium v4 — 2026-12-28
-_Généré 2026-12-28 14:43:15 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-29 02:03:20 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **SHORT_PREMIUM_STRONG** · basis 106.46 €/t · z 1.603 (official_rolling)

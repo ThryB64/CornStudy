@@ -1,5 +1,5 @@
 # 📊 Dashboard indicateur premium v5 — 2026-12-28
-_Généré 2026-12-28 14:44:43 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-29 02:06:30 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **SHORT_PREMIUM_STRONG** · basis 106.46 €/t · z 1.603 (official_rolling)
@@ -12,7 +12,7 @@ _Généré 2026-12-28 14:44:43 UTC · RESEARCH_ONLY_NOT_TRADING_
 - Compression réalisée **-6.57 €/t** · MFE 0.35 · MAE 6.57 · distance z→0.5 : 1.103
 
 ## Contexte marché
-- Courbe EMA : NARROWING (spread front-next 4.0 €/t, BACKWARDATION)
+- Courbe EMA : NARROWING (spread front-next 3.5 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.881 · substitution DATA_BLOCKED
 - CBOT_SUPPORT LOW · ADVERSE_RISK LOW · PHYSICAL_TENSION MEDIUM
 - Météo US UNKNOWN (stale) · Météo EU LOW
@@ -20,7 +20,7 @@ _Généré 2026-12-28 14:44:43 UTC · RESEARCH_ONLY_NOT_TRADING_
 ## Officiel / proxy & jalons
 - Jours officiels **151** · prochain jalon **180** (bilan forward) · z rolling officiel True
 - Validation V178 (40 j) : **PROXY_RESEARCH_ONLY** · paires proxy↔officiel 61
-- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'TRIGGERED 151/150', 'V168_MATIF': 'TRIGGERED 150/150', 'V155_SUMMER': 'TRIGGERED 293/150'}
+- Re-runs data-gated (V177) : {'V166_OFFICIAL': 'TRIGGERED 151/150', 'V168_MATIF': 'TRIGGERED 150/150', 'V155_SUMMER': 'TRIGGERED 294/150'}
 
 ## Santé du système
 - Cohérence LIVE_SIGNAL_CONSISTENT · fraîcheur CONTEXT_COHERENT · scope_clean True

@@ -17,7 +17,7 @@
     },
     {
       "layer": "daily_latest",
-      "as_of": "2026-12-28",
+      "as_of": "2026-12-29",
       "signal_tier": "SHORT_PREMIUM_MODERATE"
     }
   ],
@@ -33,23 +33,44 @@
       "layer": "v99",
       "as_of": "2026-06-01",
       "signal_tier": "SHORT_PREMIUM_EXTREME"
-    },
-    {
-      "layer": "daily_latest",
-      "as_of": "2026-12-28",
-      "signal_tier": "SHORT_PREMIUM_MODERATE"
     }
   ],
   "consistent": true,
   "verdict": "LIVE_SIGNAL_CONSISTENT",
-  "n_revisions_logged": 26,
+  "n_revisions_logged": 27,
   "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-29, SHORT_PREMIUM_MODERATE, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
   "note": "R\u00e9vision audit\u00e9e du jour courant uniquement (PROVISIONAL) ; pass\u00e9 FINAL immuable. CONTEXTE de coh\u00e9rence, jamais un veto.",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "revision": {
-    "status": "NO_CHANGE",
+    "status": "CHANGES_DETECTED_APPEND_ONLY",
     "price_date": "2026-12-29",
-    "record_status": "PROVISIONAL",
-    "signal_tier": "SHORT_PREMIUM_MODERATE"
+    "changes": {
+      "official_front_settlement": {
+        "old": 267.0,
+        "new": 268.0
+      },
+      "cbot_cents_bu": {
+        "old": 443.0,
+        "new": 445.25
+      },
+      "eurusd": {
+        "old": 1.0677,
+        "new": 1.063
+      },
+      "cbot_eur_t": {
+        "old": 163.34,
+        "new": 164.89
+      },
+      "basis_official_eur_t": {
+        "old": 103.66,
+        "new": 103.11
+      },
+      "basis_z_used": {
+        "old": 1.34,
+        "new": 1.284
+      }
+    },
+    "new_signal_tier": "SHORT_PREMIUM_MODERATE",
+    "note": "journal NON modifi\u00e9 (V27 seul writer, append-only V150)"
   }
 }

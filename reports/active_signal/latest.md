@@ -11,9 +11,9 @@ _Généré au 2026-12-29 · RESEARCH_ONLY_NOT_TRADING_
 
 ## Machine d'état & contexte
 - nature : **PRIME_EXCESSIVE** · cycle : **COMPRESSION_DELAYED**
-- objectif : z->0.5 · qualité : CONFIRMED_SIGNAL · composite : None
-- courbe : NARROWING · tension physique : MEDIUM · CBOT support : LOW · ADVERSE : MEDIUM
-- météo US : LOW · météo EU : UNKNOWN
+- objectif : z->0 · qualité : CONFIRMED_SIGNAL · composite : None
+- courbe : NARROWING · tension physique : MEDIUM · CBOT support : MEDIUM · ADVERSE : MEDIUM
+- météo US : UNKNOWN · météo EU : LOW
 
 ## Jour par jour (sessions officielles)
 | date | session | basis | z | tier | cbot_eur_t | curve_spread | curve_shape | matif_wheat_corn |
@@ -26,4 +26,4 @@ _Généré au 2026-12-29 · RESEARCH_ONLY_NOT_TRADING_
 | 2026-12-23 | PROVISIONAL | 105.21 | 1.51 | SHORT_PREMIUM_STRONG | 163.79 | 3.50 | BACKWARDATION | 0.87 |
 | 2026-12-24 | PROVISIONAL | 105.34 | 1.51 | SHORT_PREMIUM_STRONG | 164.41 | 4.00 | BACKWARDATION | 0.88 |
 | 2026-12-28 | PROVISIONAL | 106.46 | 1.60 | SHORT_PREMIUM_STRONG | 162.04 | 3.50 | BACKWARDATION | 0.88 |
-| 2026-12-29 | PROVISIONAL | 103.66 | 1.34 | SHORT_PREMIUM_MODERATE | 163.34 | 3.50 | BACKWARDATION | 0.88 |
+| 2026-12-29 | PROVISIONAL | 103.66 | 1.34 | SHORT_PREMIUM_MODERATE | 163.34 | 3.25 | BACKWARDATION | 0.88 |

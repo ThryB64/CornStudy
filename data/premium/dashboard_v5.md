@@ -1,21 +1,21 @@
 # 📊 Dashboard indicateur premium v5 — 2026-12-29
-_Généré 2026-12-29 13:52:22 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-29 23:52:48 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 ## Signal
 - **SHORT_PREMIUM_MODERATE** · basis 103.66 €/t · z 1.34 (official_rolling)
 - Baseline vs confirmé : **BASELINE z>1 ACTIVE · CONFIRMÉ z≥1.2** · qualité **CONFIRMED_SIGNAL** · score composite **2/5** (V176, qualifie sans remplacer la baseline)
 - Machine d'état : **COMPRESSION_DELAYED** · nature **PRIME_EXCESSIVE** · cycle **COMPRESSION_DELAYED**
-- Objectif **z->0.5** · horizon ~47 j
+- Objectif **z->0** · horizon ~47 j
 
 ## Signal actif (V124/V179)
 - Entrée 2026-12-16 (z 1.074) · 13 j · statut **SLOW**
 - Compression réalisée **-3.77 €/t** · MFE 0.35 · MAE 6.57 · distance z→0.5 : 0.84
 
 ## Contexte marché
-- Courbe EMA : NARROWING (spread front-next 3.5 €/t, BACKWARDATION)
+- Courbe EMA : NARROWING (spread front-next 3.25 €/t, BACKWARDATION)
 - MATIF blé/maïs : 0.877 · substitution DATA_BLOCKED
-- CBOT_SUPPORT LOW · ADVERSE_RISK MEDIUM · PHYSICAL_TENSION MEDIUM
-- Météo US LOW · Météo EU UNKNOWN (stale)
+- CBOT_SUPPORT MEDIUM · ADVERSE_RISK MEDIUM · PHYSICAL_TENSION MEDIUM
+- Météo US UNKNOWN (stale) · Météo EU LOW
 
 ## Officiel / proxy & jalons
 - Jours officiels **152** · prochain jalon **180** (bilan forward) · z rolling officiel True

@@ -1,14 +1,14 @@
 {
   "version": "V139-STATE-MACHINE",
   "verdict": "STATE_MACHINE_BUILT",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "signal_tier": "SHORT_PREMIUM_MODERATE",
-  "basis_z": 1.34,
+  "basis_z": 1.264,
   "inputs": {
     "health_status": "SLOW",
     "physical_tension": "MEDIUM",
     "curve_trend": "NARROWING",
-    "compression_realized": -3.77
+    "compression_realized": -3.0
   },
   "prime_nature": "PRIME_EXCESSIVE",
   "lifecycle_state": "COMPRESSION_DELAYED",
@@ -16,7 +16,7 @@
   "signal_quality": "CONFIRMED_SIGNAL",
   "composite_score": 2,
   "quality_note": null,
-  "interpretation": "Au 2026-12-29 : SHORT_PREMIUM_MODERATE (z 1.34). Nature **PRIME_EXCESSIVE** (tension MEDIUM), cycle de vie **COMPRESSION_DELAYED** (sant\u00e9 SLOW, compression -3.77). \u00c9tat headline : **COMPRESSION_DELAYED**. La machine d'\u00e9tat situe le signal dans son cycle (pas seulement oui/non), \u00e0 partir de briques existantes.",
+  "interpretation": "Au 2026-12-30 : SHORT_PREMIUM_MODERATE (z 1.264). Nature **PRIME_EXCESSIVE** (tension MEDIUM), cycle de vie **COMPRESSION_DELAYED** (sant\u00e9 SLOW, compression -3.0). \u00c9tat headline : **COMPRESSION_DELAYED**. La machine d'\u00e9tat situe le signal dans son cycle (pas seulement oui/non), \u00e0 partir de briques existantes.",
   "note": "Aucun fit ; r\u00e8gles sur diagnostics V124/V109/V125. Contexte, jamais un veto. Se densifie forward.",
   "status": "RESEARCH_ONLY_NOT_TRADING"
 }

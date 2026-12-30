@@ -1,14 +1,14 @@
-# Rapport forward mensuel v2 — 2026-12-29
+# Rapport forward mensuel v2 — 2026-12-30
 
-_Généré 2026-12-29 23:51:54 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-30 13:01:57 UTC · RESEARCH_ONLY_NOT_TRADING_
 
-- **Jours officiels** : 152 (2026-05-29 → 2026-12-29)
-- **Tiers** : {'SHORT_PREMIUM_MODERATE': 79, 'NO_SIGNAL': 67, 'SHORT_PREMIUM_STRONG': 60, 'SHORT_PREMIUM_EXTREME': 35}
-- **Basis officiel** : moy 88.75 · dernier 103.66 €/t
+- **Jours officiels** : 153 (2026-05-29 → 2026-12-30)
+- **Tiers** : {'SHORT_PREMIUM_MODERATE': 80, 'NO_SIGNAL': 67, 'SHORT_PREMIUM_STRONG': 60, 'SHORT_PREMIUM_EXTREME': 35}
+- **Basis officiel** : moy 88.81 · dernier 102.89 €/t
 - **Cohérence signal (V122)** : LIVE_SIGNAL_CONSISTENT
 - **Signal actif (V124)** : SLOW · MFE 0.35 · MAE 6.57
 - **Courbe (V125)** : tendance NARROWING · tension MEDIUM
-- **Substitution MATIF (V126)** : ratio 0.8773
+- **Substitution MATIF (V126)** : ratio 0.8871
 - **Météo US (V127)** : None
 - **Proxy/officiel (V103)** : None
 - **Avant bilan sérieux** : ~0.0 mois
@@ -24,4 +24,4 @@ _Généré 2026-12-29 23:51:54 UTC · RESEARCH_ONLY_NOT_TRADING_
 | 2026-09 | 40 | {'NO_SIGNAL': 29, 'SHORT_PREMIUM_MODERATE': 7, 'SHORT_PREMIUM_STRONG': 4} | 86.35 | 79.7 |
 | 2026-10 | 34 | {'SHORT_PREMIUM_EXTREME': 14, 'SHORT_PREMIUM_STRONG': 10, 'SHORT_PREMIUM_MODERATE': 7, 'NO_SIGNAL': 3} | 101.79 | 100.97 |
 | 2026-11 | 21 | {'SHORT_PREMIUM_MODERATE': 10, 'NO_SIGNAL': 5, 'SHORT_PREMIUM_STRONG': 5, 'SHORT_PREMIUM_EXTREME': 1} | 99.92 | 104.96 |
-| 2026-12 | 24 | {'SHORT_PREMIUM_MODERATE': 15, 'SHORT_PREMIUM_STRONG': 5, 'NO_SIGNAL': 4} | 101.52 | 103.66 |
+| 2026-12 | 25 | {'SHORT_PREMIUM_MODERATE': 16, 'SHORT_PREMIUM_STRONG': 5, 'NO_SIGNAL': 4} | 101.58 | 102.89 |

@@ -158,3 +158,4 @@
 {"date": "2026-12-24", "cbot_at_eu_settle": 448.0, "cbot_us_close": 448.0, "move": 0.0, "logged_at": "2026-12-24 12:43:28 UTC"}
 {"date": "2026-12-28", "cbot_at_eu_settle": 440.25, "cbot_us_close": 439.5, "move": -0.75, "logged_at": "2026-12-28 14:43:15 UTC"}
 {"date": "2026-12-29", "cbot_at_eu_settle": 438.75, "cbot_us_close": 438.75, "move": 0.0, "logged_at": "2026-12-29 02:03:20 UTC"}
+{"date": "2026-12-30", "cbot_at_eu_settle": 445.0, "cbot_us_close": 445.0, "move": 0.0, "logged_at": "2026-12-30 13:01:57 UTC"}

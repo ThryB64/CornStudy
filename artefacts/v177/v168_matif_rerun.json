@@ -1,7 +1,7 @@
 {
   "rerun": "V168_MATIF",
   "gate": 150,
-  "n": 152,
+  "n": 153,
   "status": "TRIGGERED",
   "protocol": "corr(ratio_z MATIF, basis_z) vs incumbent bl\u00e9 CBOT, marge +0.03 \u2014 fig\u00e9 V168 2026-06-11",
   "result": {

@@ -1,5 +1,5 @@
 # Cycle de vie du signal actif — 2026-12-30
-_Généré 2026-12-30 23:53:52 UTC · RESEARCH_ONLY_NOT_TRADING_
+_Généré 2026-12-31 13:22:55 UTC · RESEARCH_ONLY_NOT_TRADING_
 
 - **État** : COMPRESSION_DELAYED (nature PRIME_EXCESSIVE, cycle COMPRESSION_DELAYED)
 - **Âge** : 14 j · santé SLOW

@@ -1,9 +1,9 @@
 {
   "version": "V122-CONSISTENCY",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "reference_date": "2026-12-30",
   "reference_signal_tier": "SHORT_PREMIUM_MODERATE",
-  "reference_record_status": "PROVISIONAL",
+  "reference_record_status": "FINAL",
   "layers_checked": [
     {
       "layer": "v101",
@@ -14,11 +14,6 @@
       "layer": "v99",
       "as_of": "2026-06-01",
       "signal_tier": "SHORT_PREMIUM_EXTREME"
-    },
-    {
-      "layer": "daily_latest",
-      "as_of": "2026-12-30",
-      "signal_tier": "SHORT_PREMIUM_MODERATE"
     }
   ],
   "duplicate_dates": [],
@@ -38,7 +33,7 @@
   "consistent": true,
   "verdict": "LIVE_SIGNAL_CONSISTENT",
   "n_revisions_logged": 27,
-  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-30, SHORT_PREMIUM_MODERATE, PROVISIONAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
+  "interpretation": "R\u00e9f\u00e9rence = dernier jour du journal officiel (2026-12-30, SHORT_PREMIUM_MODERATE, FINAL). Toutes les couches dat\u00e9es concordent ; aucun doublon de date.",
   "note": "R\u00e9vision audit\u00e9e du jour courant uniquement (PROVISIONAL) ; pass\u00e9 FINAL immuable. CONTEXTE de coh\u00e9rence, jamais un veto.",
   "status": "RESEARCH_ONLY_NOT_TRADING",
   "revision": {

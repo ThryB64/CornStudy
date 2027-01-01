@@ -1,0 +1,8 @@
+{
+  "ran_at": "2027-01-01 13:52:35 UTC",
+  "as_of": "2027-01-01",
+  "mode": "retry",
+  "session_today": "NO_SESSION_HOLIDAY",
+  "result": "SKIPPED_NO_SESSION",
+  "reason": "NO_SESSION_HOLIDAY"
+}
